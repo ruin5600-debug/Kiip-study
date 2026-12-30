@@ -1,0 +1,71 @@
+# 한국어·KIIP 공부방 — iOS 빌드 (Codemagic 템플릿, 추후 확장용)
+# ─────────────────────────────────────────────────────────────
+# 사용법
+#  1) 이 파일을 GitHub 저장소 루트에 `codemagic.yaml` 이름으로 복사합니다.
+#  2) Codemagic → Add application → GitHub 저장소 선택 → codemagic.yaml 자동 인식
+#  3) Codemagic → Environment variables 에 아래를 등록합니다.
+#       APP_STORE_CONNECT_ISSUER_ID / APP_STORE_CONNECT_KEY_IDENTIFIER / APP_STORE_CONNECT_PRIVATE_KEY
+#       (App Store Connect API 키. Codemagic의 "App Store Connect integration"으로 등록해도 됩니다)
+#       CERTIFICATE_PRIVATE_KEY (iOS 배포 인증서 개인키, Codemagic "Code signing identities" 안내 참고)
+#  4) 첫 실행 전에 macOS 머신(또는 Codemagic)에서 한 번 `npx cap add ios` 로 ios/ 폴더를 만들고 커밋합니다.
+#  ※ Apple Developer Program(연 $99) 가입 및 App Store Connect 앱 레코드 생성이 선행되어야 합니다.
+workflows:
+  ios-release:
+    name: iOS Release (App Store)
+    max_build_duration: 60
+    instance_type: mac_mini_m2
+    environment:
+      node: 24
+      xcode: latest
+      cocoapods: default
+      vars:
+        APP_ID: com.hongjun.kiipstudy
+      # App Store Connect API 키(발급 후 Codemagic Environment variables 또는 integrations에 등록):
+      #   APP_STORE_CONNECT_ISSUER_ID, APP_STORE_CONNECT_KEY_IDENTIFIER, APP_STORE_CONNECT_PRIVATE_KEY
+      #   (Codemagic "App Store Connect integrations" 사용 시 integrations.app_store_connect 설정)
+    triggering:
+      events:
+        - manual
+    scripts:
+      - name: Install npm dependencies
+        working_directory: capacitor
+        script: npm install --no-audit --no-fund
+      - name: Sync Capacitor iOS
+        working_directory: capacitor
+        script: |
+          if [ ! -d ios ]; then npx cap add ios; fi
+          npx cap sync ios
+          npx capacitor-assets generate --ios || true
+      - name: Increment build number
+        working_directory: capacitor/ios/App
+        script: |
+          # 가장 최근 빌드 번호를 +1 (App Store Connect 최신 빌드 기준)
+          agvtool new-version -all $(($(agvtool what-version -terse)+1))
+      - name: Set up code signing
+        script: |
+          if [ -n "$CERTIFICATE_PRIVATE_KEY" ]; then
+            echo "$CERTIFICATE_PRIVATE_KEY" > /tmp/cert_key.pem
+            keychain initialize
+            app-store-connect fetch-signing-files "$APP_ID" --type IOS_APP_STORE --create
+            keychain add-certificates
+            xcode-project use-profiles
+          fi
+      - name: Build IPA
+        working_directory: capacitor/ios/App
+        script: |
+          xcode-project build-ipa --workspace App.xcworkspace --scheme App
+    artifacts:
+      - capacitor/ios/App/build/ios/ipa/*.ipa
+      - capacitor/ios/App/build/ios/xcode-archive/*.xcarchive
+    publishing:
+      # App Store Connect API 키를 Codemagic integrations에 연결했다면 아래 주석을 해제하세요.
+      # (키 이름·settings 문법은 Codemagic 최신 문서를 확인하세요.)
+      # app_store_connect:
+      #   api_key: <Codemagic에 등록한 키 이름>
+      #   submit_to_testflight: true
+      email:
+        recipients:
+          - <개발자 이메일>
+        notify:
+          success: true
+          failure: true

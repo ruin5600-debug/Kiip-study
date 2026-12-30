@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+  <linearGradient id="bgGradic" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#FFF9F2"/>
+    <stop offset="0.55" stop-color="#FFF1E4"/>
+    <stop offset="1" stop-color="#FFE2D3"/>
+  </linearGradient>
+  <radialGradient id="petalGradic" cx="256" cy="258" r="212" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#FFE5DC"/>
+    <stop offset="0.42" stop-color="#FFA48F"/>
+    <stop offset="0.80" stop-color="#F47A60"/>
+    <stop offset="1" stop-color="#E9583D"/>
+  </radialGradient>
+  <radialGradient id="petalShadeic" cx="256" cy="258" r="160" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.85"/>
+    <stop offset="0.7" stop-color="#FFD9CE" stop-opacity="0.25"/>
+    <stop offset="1" stop-color="#FFD9CE" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="medGradic" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#FFFFFF"/>
+    <stop offset="0.65" stop-color="#FFF8EF"/>
+    <stop offset="1" stop-color="#FFEBDC"/>
+  </linearGradient>
+  <linearGradient id="ringGradic" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#FFD98A"/>
+    <stop offset="0.5" stop-color="#F2B84B"/>
+    <stop offset="1" stop-color="#C68A1D"/>
+  </linearGradient>
+  <linearGradient id="gaGradic" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#D4502F"/>
+    <stop offset="1" stop-color="#9E3320"/>
+  </linearGradient>
+  <linearGradient id="leafGradic" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#3ED3AE"/>
+    <stop offset="1" stop-color="#128565"/>
+  </linearGradient>
+  <filter id="bluric" x="-40%" y="-40%" width="180%" height="180%">
+    <feGaussianBlur stdDeviation="10"/>
+  </filter>
+</defs>
+
+  <rect x="0" y="0" width="512" height="512" fill="url(#bgGradic)"/>
+  <circle cx="470" cy="40" r="170" fill="#F06449" opacity="0.12"/>
+  <circle cx="36" cy="476" r="170" fill="#18A885" opacity="0.13"/>
+  <circle cx="486" cy="486" r="92" fill="#F2B84B" opacity="0.20"/>
+  <circle cx="40" cy="48" r="24" fill="#F2B84B" opacity="0.55"/>
+  <circle cx="80" cy="96" r="11" fill="#F06449" opacity="0.55"/>
+  <circle cx="452" cy="210" r="10" fill="#18A885" opacity="0.55"/>
+  <circle cx="34" cy="208" r="8" fill="#F06449" opacity="0.45"/>
+
+  <g transform="translate(112 470) rotate(-140)">
+    <path d="M 0 0 C 26 -34 86 -40 124 -6 C 90 30 30 32 0 0 Z" fill="url(#leafGradic)"/>
+    <path d="M 4 0 L 108 -2" stroke="#E6F8F1" stroke-width="4" stroke-linecap="round" opacity="0.75"/>
+  </g>
+  <g transform="translate(402 470) rotate(-40) scale(-1 1)">
+    <path d="M 0 0 C 26 -34 86 -40 124 -6 C 90 30 30 32 0 0 Z" fill="url(#leafGradic)"/>
+    <path d="M 4 0 L 108 -2" stroke="#E6F8F1" stroke-width="4" stroke-linecap="round" opacity="0.75"/>
+  </g>
+<circle cx="256" cy="264" r="188" fill="#9E3320" opacity="0.16" filter="url(#bluric)"/>
+<g transform="translate(256 258) rotate(-72)"><path d="M 0 0 C -34 -16 -88 -76 -88 -132 C -88 -172 -50 -198 0 -198 C 50 -198 88 -172 88 -132 C 88 -76 34 -16 0 0 Z" fill="url(#petalGradic)" stroke="#FFE9E1" stroke-width="5" stroke-linejoin="round"/><path d="M 0 0 C -34 -16 -88 -76 -88 -132 C -88 -172 -50 -198 0 -198 C 50 -198 88 -172 88 -132 C 88 -76 34 -16 0 0 Z" fill="url(#petalShadeic)" opacity="0.55" transform="rotate(8) scale(0.72) translate(0 -8)"/></g>
+<g transform="translate(256 258) rotate(0)"><path d="M 0 0 C -34 -16 -88 -76 -88 -132 C -88 -172 -50 -198 0 -198 C 50 -198 88 -172 88 -132 C 88 -76 34 -16 0 0 Z" fill="url(#petalGradic)" stroke="#FFE9E1" stroke-width="5" stroke-linejoin="round"/><path d="M 0 0 C -34 -16 -88 -76 -88 -132 C -88 -172 -50 -198 0 -198 C 50 -198 88 -172 88 -132 C 88 -76 34 -16 0 0 Z" fill="url(#petalShadeic)" opacity="0.55" transform="rotate(8) scale(0.72) translate(0 -8)"/></g>
+<g transform="translate(256 258) rotate(72)"><path d="M 0 0 C -34 -16 -88 -76 -88 -132 C -88 -172 -50 -198 0 -198 C 50 -198 88 -172 88 -132 C 88 -76 34 -16 0 0 Z" fill="url(#petalGradic)" stroke="#FFE9E1" stroke-width="5" stroke-linejoin="round"/><path d="M 0 0 C -34 -16 -88 -76 -88 -132 C -88 -172 -50 -198 0 -198 C 50 -198 88 -172 88 -132 C 88 -76 34 -16 0 0 Z" fill="url(#petalShadeic)" opacity="0.55" transform="rotate(8) scale(0.72) translate(0 -8)"/></g>
+<g transform="translate(256 258) rotate(144)"><path d="M 0 0 C -34 -16 -88 -76 -88 -132 C -88 -172 -50 -198 0 -198 C 50 -198 88 -172 88 -132 C 88 -76 34 -16 0 0 Z" fill="url(#petalGradic)" stroke="#FFE9E1" stroke-width="5" stroke-linejoin="round"/><path d="M 0 0 C -34 -16 -88 -76 -88 -132 C -88 -172 -50 -198 0 -198 C 50 -198 88 -172 88 -132 C 88 -76 34 -16 0 0 Z" fill="url(#petalShadeic)" opacity="0.55" transform="rotate(8) scale(0.72) translate(0 -8)"/></g>
+<g transform="translate(256 258) rotate(216)"><path d="M 0 0 C -34 -16 -88 -76 -88 -132 C -88 -172 -50 -198 0 -198 C 50 -198 88 -172 88 -132 C 88 -76 34 -16 0 0 Z" fill="url(#petalGradic)" stroke="#FFE9E1" stroke-width="5" stroke-linejoin="round"/><path d="M 0 0 C -34 -16 -88 -76 -88 -132 C -88 -172 -50 -198 0 -198 C 50 -198 88 -172 88 -132 C 88 -76 34 -16 0 0 Z" fill="url(#petalShadeic)" opacity="0.55" transform="rotate(8) scale(0.72) translate(0 -8)"/></g>
+  <g transform="translate(444 122) scale(1.15)" fill="#F2B84B" opacity="0.95"><path d="M 0 -18 L 5 -5 L 18 0 L 5 5 L 0 18 L -5 5 L -18 0 L -5 -5 Z"/></g>
+  <g transform="translate(72 140) scale(0.8)" fill="#FFFFFF" opacity="0.95"><path d="M 0 -18 L 5 -5 L 18 0 L 5 5 L 0 18 L -5 5 L -18 0 L -5 -5 Z"/></g>
+  <g transform="translate(436 384) scale(0.7)" fill="#FFFFFF" opacity="0.9"><path d="M 0 -18 L 5 -5 L 18 0 L 5 5 L 0 18 L -5 5 L -18 0 L -5 -5 Z"/></g>
+
+  <circle cx="256" cy="258" r="118" fill="#9E3320" opacity="0.20" filter="url(#bluric)"/>
+  <circle cx="256" cy="258" r="108" fill="url(#medGradic)"/>
+  <circle cx="256" cy="258" r="108" fill="none" stroke="url(#ringGradic)" stroke-width="10"/>
+  <circle cx="256" cy="258" r="95" fill="none" stroke="#FFFFFF" stroke-width="2" opacity="0.7"/>
+  <text x="256" y="323.2" text-anchor="middle" font-family="Noto Sans CJK KR" font-weight="700"
+        font-size="168" fill="url(#gaGradic)">가</text>
+
+</svg>

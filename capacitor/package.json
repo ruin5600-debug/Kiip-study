@@ -1,0 +1,26 @@
+{
+  "name": "kiip-study-app",
+  "version": "2.0.0",
+  "private": true,
+  "description": "한국어·KIIP 공부방 — Capacitor Android/iOS 래퍼 (webDir: ../web, 네이티브 TTS: @capacitor-community/text-to-speech)",
+  "scripts": {
+    "add:android": "cap add android",
+    "sync": "cap sync android",
+    "copy": "cap copy android",
+    "patch:android-manifest": "python3 ci/patch_android_manifest.py",
+    "patch:android-gradle": "python3 ci/patch_android_gradle.py",
+    "open:android": "cap open android",
+    "assets:android": "capacitor-assets generate --android",
+    "build:apk:debug": "cd android && ./gradlew assembleDebug",
+    "build:aab:release": "cd android && ./gradlew bundleRelease"
+  },
+  "dependencies": {
+    "@capacitor-community/text-to-speech": "^9.0.1",
+    "@capacitor/android": "^9.2.1",
+    "@capacitor/core": "^9.2.1"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^4.0.0",
+    "@capacitor/cli": "^9.2.1"
+  }
+}

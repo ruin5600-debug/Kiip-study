@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2732" height="2732" viewBox="0 0 2732 2732">
+<defs>
+  
+  <linearGradient id="bgGradsp" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#FFF9F2"/>
+    <stop offset="0.55" stop-color="#FFF1E4"/>
+    <stop offset="1" stop-color="#FFE2D3"/>
+  </linearGradient>
+  <radialGradient id="petalGradsp" cx="256" cy="258" r="212" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#FFE5DC"/>
+    <stop offset="0.42" stop-color="#FFA48F"/>
+    <stop offset="0.80" stop-color="#F47A60"/>
+    <stop offset="1" stop-color="#E9583D"/>
+  </radialGradient>
+  <radialGradient id="petalShadesp" cx="256" cy="258" r="160" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.85"/>
+    <stop offset="0.7" stop-color="#FFD9CE" stop-opacity="0.25"/>
+    <stop offset="1" stop-color="#FFD9CE" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="medGradsp" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#FFFFFF"/>
+    <stop offset="0.65" stop-color="#FFF8EF"/>
+    <stop offset="1" stop-color="#FFEBDC"/>
+  </linearGradient>
+  <linearGradient id="ringGradsp" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#FFD98A"/>
+    <stop offset="0.5" stop-color="#F2B84B"/>
+    <stop offset="1" stop-color="#C68A1D"/>
+  </linearGradient>
+  <linearGradient id="gaGradsp" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#D4502F"/>
+    <stop offset="1" stop-color="#9E3320"/>
+  </linearGradient>
+  <linearGradient id="leafGradsp" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#3ED3AE"/>
+    <stop offset="1" stop-color="#128565"/>
+  </linearGradient>
+  <filter id="blursp" x="-40%" y="-40%" width="180%" height="180%">
+    <feGaussianBlur stdDeviation="10"/>
+  </filter>
+
+  <linearGradient id="spBg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#FFF9F2"/>
+    <stop offset="0.6" stop-color="#FFF1E4"/>
+    <stop offset="1" stop-color="#FFE6D8"/>
+  </linearGradient>
+  <filter id="spBlur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="90"/></filter>
+</defs>
+<rect width="2732" height="2732" fill="url(#spBg)"/>
+<circle cx="2400" cy="200" r="620" fill="#F06449" opacity="0.12" filter="url(#spBlur)"/>
+<circle cx="260" cy="2520" r="600" fill="#18A885" opacity="0.13" filter="url(#spBlur)"/>
+<g transform="translate(1366 1000) scale(2.35) translate(-256 -258)">
+  
+  <g transform="translate(112 470) rotate(-140)">
+    <path d="M 0 0 C 26 -34 86 -40 124 -6 C 90 30 30 32 0 0 Z" fill="url(#leafGradsp)"/>
+    <path d="M 4 0 L 108 -2" stroke="#E6F8F1" stroke-width="4" stroke-linecap="round" opacity="0.75"/>
+  </g>
+  <g transform="translate(402 470) rotate(-40) scale(-1 1)">
+    <path d="M 0 0 C 26 -34 86 -40 124 -6 C 90 30 30 32 0 0 Z" fill="url(#leafGradsp)"/>
+    <path d="M 4 0 L 108 -2" stroke="#E6F8F1" stroke-width="4" stroke-linecap="round" opacity="0.75"/>
+  </g>
+<circle cx="256" cy="264" r="188" fill="#9E3320" opacity="0.16" filter="url(#blursp)"/>
+<g transform="translate(256 258) rotate(-72)"><path d="M 0 0 C -34 -16 -88 -76 -88 -132 C -88 -172 -50 -198 0 -198 C 50 -198 88 -172 88 -132 C 88 -76 34 -16 0 0 Z" fill="url(#petalGradsp)" stroke="#FFE9E1" stroke-width="5" stroke-linejoin="round"/><path d="M 0 0 C -34 -16 -88 -76 -88 -132 C -88 -172 -50 -198 0 -198 C 50 -198 88 -172 88 -132 C 88 -76 34 -16 0 0 Z" fill="url(#petalShadesp)" opacity="0.55" transform="rotate(8) scale(0.72) translate(0 -8)"/></g>
+<g transform="translate(256 258) rotate(0)"><path d="M 0 0 C -34 -16 -88 -76 -88 -132 C -88 -172 -50 -198 0 -198 C 50 -198 88 -172 88 -132 C 88 -76 34 -16 0 0 Z" fill="url(#petalGradsp)" stroke="#FFE9E1" stroke-width="5" stroke-linejoin="round"/><path d="M 0 0 C -34 -16 -88 -76 -88 -132 C -88 -172 -50 -198 0 -198 C 50 -198 88 -172 88 -132 C 88 -76 34 -16 0 0 Z" fill="url(#petalShadesp)" opacity="0.55" transform="rotate(8) scale(0.72) translate(0 -8)"/></g>
+<g transform="translate(256 258) rotate(72)"><path d="M 0 0 C -34 -16 -88 -76 -88 -132 C -88 -172 -50 -198 0 -198 C 50 -198 88 -172 88 -132 C 88 -76 34 -16 0 0 Z" fill="url(#petalGradsp)" stroke="#FFE9E1" stroke-width="5" stroke-linejoin="round"/><path d="M 0 0 C -34 -16 -88 -76 -88 -132 C -88 -172 -50 -198 0 -198 C 50 -198 88 -172 88 -132 C 88 -76 34 -16 0 0 Z" fill="url(#petalShadesp)" opacity="0.55" transform="rotate(8) scale(0.72) translate(0 -8)"/></g>
+<g transform="translate(256 258) rotate(144)"><path d="M 0 0 C -34 -16 -88 -76 -88 -132 C -88 -172 -50 -198 0 -198 C 50 -198 88 -172 88 -132 C 88 -76 34 -16 0 0 Z" fill="url(#petalGradsp)" stroke="#FFE9E1" stroke-width="5" stroke-linejoin="round"/><path d="M 0 0 C -34 -16 -88 -76 -88 -132 C -88 -172 -50 -198 0 -198 C 50 -198 88 -172 88 -132 C 88 -76 34 -16 0 0 Z" fill="url(#petalShadesp)" opacity="0.55" transform="rotate(8) scale(0.72) translate(0 -8)"/></g>
+<g transform="translate(256 258) rotate(216)"><path d="M 0 0 C -34 -16 -88 -76 -88 -132 C -88 -172 -50 -198 0 -198 C 50 -198 88 -172 88 -132 C 88 -76 34 -16 0 0 Z" fill="url(#petalGradsp)" stroke="#FFE9E1" stroke-width="5" stroke-linejoin="round"/><path d="M 0 0 C -34 -16 -88 -76 -88 -132 C -88 -172 -50 -198 0 -198 C 50 -198 88 -172 88 -132 C 88 -76 34 -16 0 0 Z" fill="url(#petalShadesp)" opacity="0.55" transform="rotate(8) scale(0.72) translate(0 -8)"/></g>
+  <g transform="translate(444 122) scale(1.15)" fill="#F2B84B" opacity="0.95"><path d="M 0 -18 L 5 -5 L 18 0 L 5 5 L 0 18 L -5 5 L -18 0 L -5 -5 Z"/></g>
+  <g transform="translate(72 140) scale(0.8)" fill="#FFFFFF" opacity="0.95"><path d="M 0 -18 L 5 -5 L 18 0 L 5 5 L 0 18 L -5 5 L -18 0 L -5 -5 Z"/></g>
+  <g transform="translate(436 384) scale(0.7)" fill="#FFFFFF" opacity="0.9"><path d="M 0 -18 L 5 -5 L 18 0 L 5 5 L 0 18 L -5 5 L -18 0 L -5 -5 Z"/></g>
+
+  <circle cx="256" cy="258" r="118" fill="#9E3320" opacity="0.20" filter="url(#blursp)"/>
+  <circle cx="256" cy="258" r="108" fill="url(#medGradsp)"/>
+  <circle cx="256" cy="258" r="108" fill="none" stroke="url(#ringGradsp)" stroke-width="10"/>
+  <circle cx="256" cy="258" r="95" fill="none" stroke="#FFFFFF" stroke-width="2" opacity="0.7"/>
+  <text x="256" y="323.2" text-anchor="middle" font-family="Noto Sans CJK KR" font-weight="700"
+        font-size="168" fill="url(#gaGradsp)">가</text>
+
+</g>
+<text x="1366" y="1760" text-anchor="middle" font-family="Noto Sans CJK KR" font-weight="700" font-size="150" fill="#202A35">한국어·KIIP 공부방</text>
+<text x="1366" y="1910" text-anchor="middle" font-family="Noto Sans Lao" font-weight="700" font-size="72" fill="#128565">ຫ້ອງຮຽນພາສາເກົາຫຼີ·KIIP</text>
+<text x="1366" y="2020" text-anchor="middle" font-family="Noto Sans Thai" font-weight="700" font-size="72" fill="#C68A1D">ห้องเรียนเกาหลี·KIIP</text>
+</svg>

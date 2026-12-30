@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#FFF9F2">
+<meta name="description" content="개인정보처리방침 · 한국어·KIIP 공부방 (한국어 / English / ລາວ / ไทย)">
+<title>개인정보처리방침 · 한국어·KIIP 공부방</title>
+<!--
+  한국어·KIIP 공부방 — 개인정보처리방침 (한·영·로·태 4개 언어)
+  · 앱 버전: 2.0 (com.hongjun.kiipstudy)
+  · 시행일: 2026-12-28
+  · 공개 전 확인: 아래 각 언어 "문의" 항목의 ruin5600@gmail.com 자리표시자를
+    실제 연락 받을 이메일 주소로 바꿔 주세요. (4곳)
+  · 나중에 광고(AdMob 등) SDK나 계정/동기화 기능을 추가하면 이 문서를 반드시 갱신하세요.
+-->
+<style>
+  :root{
+    --bg:#FFF9F2; --bg-warm:#FFEFE2; --surface:#FFFFFF; --surface-soft:#FFF4E8;
+    --ink:#202A35; --muted:#5E6B79; --line:#F0E2D2;
+    --coral:#F06449; --coral-deep:#C9452D; --coral-ink:#8A2A18; --coral-soft:#FFE6DF;
+    --mint:#18A885; --mint-deep:#128565; --mint-ink:#0F5D49; --mint-soft:#DDF6EE;
+    --gold:#F2B84B; --gold-ink:#8A5A06; --gold-soft:#FFF3D6;
+    --radius:22px; --shadow:0 10px 28px rgba(180,120,70,0.12);
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:
+      radial-gradient(circle at 92% -4%, rgba(240,100,73,0.16), transparent 42%),
+      radial-gradient(circle at 0% 10%, rgba(24,168,133,0.14), transparent 40%),
+      linear-gradient(180deg, var(--bg) 0%, var(--bg-warm) 100%);
+    background-attachment:fixed;
+    color:var(--ink);
+    font-family: Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Noto Sans Lao", "Noto Sans Thai", "Leelawadee UI", "Thonburi", sans-serif;
+    line-height:1.72; -webkit-text-size-adjust:100%;
+  }
+  .wrap{max-width:860px;margin:0 auto;padding:0 18px}
+  header.hero{padding:34px 0 18px}
+  .brand{display:flex;align-items:center;gap:14px}
+  .logo{
+    width:56px;height:56px;border-radius:16px;flex:0 0 auto;
+    background:linear-gradient(160deg,#FFF1E4,#FFE2D3);
+    display:flex;align-items:center;justify-content:center;
+    color:var(--coral-deep);font-weight:800;font-size:30px;
+    box-shadow:var(--shadow);border:3px solid #FFF;
+  }
+  .brand .app{font-weight:800;font-size:18px;margin:0;letter-spacing:-0.01em}
+  .brand .pkg{font-size:13px;color:var(--muted);margin:0}
+  .subtitle{font-size:14px;color:var(--coral-ink);background:var(--coral-soft);
+    display:inline-block;padding:5px 14px;border-radius:999px;font-weight:700;margin-top:16px}
+  .langs{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+  .langs button{
+    font:inherit;font-weight:700;font-size:15px;cursor:pointer;
+    border:2px solid var(--line);background:#FFF;color:var(--ink);
+    padding:9px 16px;border-radius:999px;transition:.15s;
+  }
+  .langs button:hover{border-color:var(--coral)}
+  .langs button[aria-selected="true"]{background:var(--coral-deep);border-color:var(--coral-deep);color:#FFF}
+  main{padding:6px 0 30px}
+  .doc{display:none;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    box-shadow:var(--shadow);padding:28px 26px 30px}
+  .doc.active{display:block}
+  .doc h1{font-size:26px;margin:0 0 6px;letter-spacing:-0.02em;line-height:1.35}
+  .doc .meta{font-size:14px;color:var(--muted);margin:0 0 14px}
+  .doc .lead{background:var(--mint-soft);color:var(--mint-ink);border-radius:14px;
+    padding:12px 16px;margin:0 0 20px;font-size:15px;line-height:1.65}
+  .doc h2{font-size:17px;margin:24px 0 8px;padding-left:12px;border-left:5px solid var(--coral);
+    line-height:1.4;letter-spacing:-0.01em}
+  .doc p{margin:0 0 8px;font-size:15.5px;color:#2B3643}
+  .doc ul{margin:6px 0 10px;padding-left:20px}
+  .doc li{margin:3px 0;font-size:15.5px;color:#2B3643}
+  .doc .note{background:var(--gold-soft);color:var(--gold-ink);border-radius:12px;padding:10px 14px;
+    font-size:14px;margin-top:10px}
+  .doc .contact{background:var(--surface-soft);border:1px dashed var(--coral);border-radius:14px;
+    padding:12px 16px;font-weight:700;color:var(--coral-ink);margin-top:6px}
+  .doc .todo{background:#FFE6DF;border-radius:6px;padding:1px 6px;font-weight:700}
+  footer{text-align:center;font-size:13px;color:var(--muted);padding:6px 18px 44px}
+  @media (max-width:520px){
+    .doc{padding:22px 18px 24px;border-radius:18px}
+    .doc h1{font-size:22px}
+    .doc p,.doc li{font-size:15px}
+  }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="brand">
+      <div class="logo" aria-hidden="true">가</div>
+      <div>
+        <p class="app">한국어·KIIP 공부방</p>
+        <p class="pkg">com.hongjun.kiipstudy · v2.0 · 2026-12-28</p>
+      </div>
+    </div>
+    <div class="subtitle">개인정보처리방침 · Privacy Policy · ນະໂຍບາຍຄວາມເປັນສ່ວນຕົວ · นโยบายความเป็นส่วนตัว</div>
+    <div class="langs" role="tablist" aria-label="Language">
+      <button type="button" role="tab" data-lang="ko" aria-selected="true">한국어</button>
+      <button type="button" role="tab" data-lang="en" aria-selected="false">English</button>
+      <button type="button" role="tab" data-lang="lo" aria-selected="false">ລາວ</button>
+      <button type="button" role="tab" data-lang="th" aria-selected="false">ไทย</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+<!-- ═══════════════ 한국어 ═══════════════ -->
+<section class="doc active" data-lang="ko" lang="ko">
+  <h1>개인정보처리방침</h1>
+  <p class="meta">시행일: 2026년 12월 28일 · 적용 대상: 한국어·KIIP 공부방 (Android 앱, iPhone·PC 웹앱/PWA)</p>
+  <p class="lead">한국어·KIIP 공부방(이하 “앱”)은 여러분의 개인정보를 소중히 여기며, 아래와 같이 정보를 처리합니다. 이 방침은 Android 앱과 웹(PWA) 버전 모두에 적용됩니다.</p>
+
+  <h2>1. 수집하는 개인정보</h2>
+  <p>앱은 어떠한 개인정보도 수집하지 않습니다. 회원가입과 로그인이 없으며, 이름·이메일·전화번호·주소·위치·연락처·사진·기기 식별자·광고 ID 등 어떤 정보도 요구하거나 저장하지 않습니다.</p>
+
+  <h2>2. 기기 안에만 저장되는 정보</h2>
+  <p>학습 편의를 위해 아래 정보를 사용자 기기의 앱/브라우저 저장소(localStorage, sessionStorage)에만 저장합니다.</p>
+  <ul>
+    <li>낱말 카드 학습 상태(‘외웠어요’, ‘다시 보기’)</li>
+    <li>오늘의 학습 스탬프</li>
+    <li>미니게임 최고 기록</li>
+    <li>모의퀴즈 오답 기록</li>
+    <li>시험 준비 체크리스트 체크 상태</li>
+    <li>화면 표시 언어(라오어/태국어)</li>
+    <li>마지막으로 보던 탭(임시 저장)</li>
+  </ul>
+  <p>이 정보는 기기 밖으로 전송되지 않으며 운영자도 볼 수 없습니다. 앱을 삭제하거나 브라우저의 사이트 데이터를 지우면 함께 삭제됩니다.</p>
+
+  <h2>3. 외부 서버 통신 없음</h2>
+  <p>앱은 외부 서버, 분석 도구, 광고 SDK, 소셜 로그인 서비스와 통신하지 않습니다. 웹(PWA) 버전의 오프라인 캐시(Service Worker)는 같은 웹사이트의 정적 파일(앱 화면, 아이콘, 설정 파일)만 기기에 저장합니다.</p>
+
+  <h2>4. 소리 듣기(TTS)</h2>
+  <p>단어 발음 듣기 기능은 기기의 운영체제가 제공하는 음성 합성(TTS) 기능을 이용합니다. 앱은 발음할 텍스트를 별도 서버로 보내지 않으며, 음성 처리 방식은 기기 설정에 등록된 TTS 엔진을 따릅니다.</p>
+
+  <h2>5. 앱 권한</h2>
+  <p>앱은 연락처·위치·카메라·마이크·사진 등 민감한 권한을 요청하지 않습니다. Android 앱 버전에는 화면을 불러오기 위한 인터넷 접근 권한만 기본으로 포함되며, 이 권한으로 학습 정보를 어디에도 보내지 않습니다.</p>
+
+  <h2>6. 제3자 제공·공유 및 국외 이전</h2>
+  <p>수집하는 정보가 없으므로 제3자에게 제공·공유하거나 국외로 이전하는 정보가 없습니다.</p>
+
+  <h2>7. 아동의 개인정보</h2>
+  <p>앱은 아동을 포함해 누구의 개인정보도 수집하지 않습니다.</p>
+
+  <h2>8. 보관 기간과 삭제 방법</h2>
+  <p>별도 서버에 보관하는 정보가 없습니다. 기기 안의 학습 기록은 앱 삭제(Android 설정 → 앱 → 삭제) 또는 브라우저의 사이트 데이터 삭제로 사용자가 언제든 직접 지울 수 있습니다.</p>
+
+  <h2>9. 방침의 변경</h2>
+  <p>앱에 새로운 기능(예: 광고(AdMob 등) SDK 추가, 계정·동기화 기능 추가)이 생기면 저장·수집되는 정보가 달라질 수 있습니다. 그 경우 이 방침을 갱신하고 시행일을 표시하며, 중요한 변경은 앱 또는 스토어 등록정보에 미리 안내합니다. 2026년 12월 28일 기준으로 광고 SDK는 포함되어 있지 않습니다.</p>
+
+  <h2>10. KIIP 관련 안내</h2>
+  <p>본 앱은 독립적으로 제작된 한국어 학습 앱으로, 법무부 사회통합프로그램(KIIP) 운영기관 및 관련 정부 기관과 어떠한 제휴·후원·보증 관계도 없습니다.</p>
+
+  <h2>11. 문의</h2>
+  <p>이 방침에 대해 궁금한 점이 있으면 아래로 연락해 주세요.</p>
+  <p class="contact">이메일: <a href="mailto:ruin5600@gmail.com">ruin5600@gmail.com</a></p>
+</section>
+
+<!-- ═══════════════ English ═══════════════ -->
+<section class="doc" data-lang="en" lang="en">
+  <h1>Privacy Policy</h1>
+  <p class="meta">Effective date: December 28, 2026 · Applies to: Korean·KIIP Study Room (Android app, iPhone/PC web app / PWA)</p>
+  <p class="lead">Korean·KIIP Study Room (“the App”) respects your privacy. This policy explains how the App handles information and applies to both the Android app and the web (PWA) version.</p>
+
+  <h2>1. Information we collect</h2>
+  <p>The App does not collect any personal information. There is no sign-up or login, and the App never asks for or stores your name, email address, phone number, address, location, contacts, photos, device identifiers, advertising ID, or any similar information.</p>
+
+  <h2>2. Information stored only on your device</h2>
+  <p>To support your study, the App saves the following only in your device’s app/browser storage (localStorage, sessionStorage):</p>
+  <ul>
+    <li>Word card status (“known”, “review”)</li>
+    <li>Daily study stamps</li>
+    <li>Mini-game high scores</li>
+    <li>Mock quiz wrong-answer records</li>
+    <li>Exam-prep checklist checks</li>
+    <li>Display language (Lao/Thai)</li>
+    <li>The last tab you had open (temporary)</li>
+  </ul>
+  <p>This information never leaves your device and cannot be seen by the developer. It is deleted when you uninstall the App or clear the website’s data in your browser.</p>
+
+  <h2>3. No communication with external servers</h2>
+  <p>The App does not communicate with any external server, analytics tool, advertising SDK, or social login service. The offline cache (Service Worker) of the web (PWA) version stores only static files of the same website (app screen, icons, configuration files) on your device.</p>
+
+  <h2>4. Listen feature (TTS)</h2>
+  <p>The word pronunciation feature uses text-to-speech (TTS) provided by your device’s operating system. The App does not send any text to a separate server; how speech is processed depends on the TTS engine configured on your device.</p>
+
+  <h2>5. App permissions</h2>
+  <p>The App does not request sensitive permissions such as contacts, location, camera, microphone, or photos. The Android version includes only the Internet access permission needed to load the app screen, and it does not send study information anywhere through that permission.</p>
+
+  <h2>6. Sharing with third parties and international transfer</h2>
+  <p>Because the App collects no information, none is provided to, shared with, or transferred internationally to third parties.</p>
+
+  <h2>7. Children’s privacy</h2>
+  <p>The App does not collect personal information from anyone, including children.</p>
+
+  <h2>8. Retention and deletion</h2>
+  <p>No information is kept on any server. You can delete the study records on your device at any time by uninstalling the App (Android Settings → Apps → Uninstall) or by clearing the website’s data in your browser.</p>
+
+  <h2>9. Changes to this policy</h2>
+  <p>If a future feature changes what is stored or collected—for example, adding an advertising SDK (such as AdMob) or account/sync features—this policy will be updated with a new effective date, and important changes will be announced in the App or the store listing. As of December 28, 2026, no advertising SDK is included.</p>
+
+  <h2>10. About KIIP</h2>
+  <p>The App is an independently made Korean study app and has no partnership, sponsorship, or endorsement relationship with the Korean Ministry of Justice, any KIIP operating institution, or any related government body.</p>
+
+  <h2>11. Contact</h2>
+  <p>If you have any questions about this policy, please contact:</p>
+  <p class="contact">Email: <a href="mailto:ruin5600@gmail.com">ruin5600@gmail.com</a></p>
+</section>
+
+<!-- ═══════════════ ລາວ ═══════════════ -->
+<section class="doc" data-lang="lo" lang="lo">
+  <h1>ນະໂຍບາຍຄວາມເປັນສ່ວນຕົວ</h1>
+  <p class="meta">ວັນທີໃຊ້ບັງຄັບ: 28 ທັນວາ 2026 · ໃຊ້ກັບ: ຫ້ອງຮຽນພາສາເກົາຫຼີ·KIIP (ແອັບ Android ແລະ ເວັບແອັບ/PWA ໃນ iPhone·PC)</p>
+  <p class="lead">ຫ້ອງຮຽນພາສາເກົາຫຼີ·KIIP (ຕໍ່ໄປນີ້ເອີ້ນວ່າ “ແອັບ”) ເຄົາລົບຄວາມເປັນສ່ວນຕົວຂອງທ່ານ. ນະໂຍບາຍນີ້ອະທິບາຍວິທີການຈັດການຂໍ້ມູນ ແລະ ໃຊ້ໄດ້ທັງແອັບ Android ແລະ ເວັບ (PWA).</p>
+
+  <h2>1. ຂໍ້ມູນສ່ວນຕົວທີ່ເກັບກຳ</h2>
+  <p>ແອັບບໍ່ເກັບກຳຂໍ້ມູນສ່ວນຕົວໃດໆ. ບໍ່ມີການສະໝັກ ຫຼື ເຂົ້າລະບົບ. ແອັບບໍ່ຂໍ ຫຼື ບັນທຶກ ຊື່, ອີເມວ, ເບີໂທລະສັບ, ທີ່ຢູ່, ຕຳແໜ່ງ, ລາຍຊື່ຜູ້ຕິດຕໍ່, ຮູບພາບ, ລະຫັດເຄື່ອງ ຫຼື ລະຫັດໂຄສະນາ ໃດໆ.</p>
+
+  <h2>2. ຂໍ້ມູນທີ່ເກັບໄວ້ໃນເຄື່ອງເທົ່ານັ້ນ</h2>
+  <p>ເພື່ອອຳນວຍການຮຽນ, ແອັບເກັບຂໍ້ມູນຕໍ່ໄປນີ້ໄວ້ໃນພື້ນທີ່ເກັບຂອງແອັບ/ບຣາວເຊີ (localStorage, sessionStorage) ໃນເຄື່ອງຂອງທ່ານເທົ່ານັ້ນ:</p>
+  <ul>
+    <li>ສະຖານະບັດຄຳສັບ (“ຈຳໄດ້”, “ທົບທວນ”)</li>
+    <li>ສະມາຄັນການຮຽນປະຈຳວັນ</li>
+    <li>ສະຖິຕິສູງສຸດຂອງເກມນ້ອຍ</li>
+    <li>ບັນທຶກຂໍ້ທີ່ຕອບຜິດໃນຂໍ້ສອບຈຳລອງ</li>
+    <li>ສະຖານະລາຍການກວດສອບກຽມສອບ</li>
+    <li>ພາສາທີ່ສະແດງ (ລາວ/ໄທ)</li>
+    <li>ແທັບທີ່ເປີດຫຼ້າສຸດ (ຊົ່ວຄາວ)</li>
+  </ul>
+  <p>ຂໍ້ມູນນີ້ບໍ່ຖືກສົ່ງອອກນອກເຄື່ອງ ແລະ ຜູ້ພັດທະນາກໍບໍ່ສາມາດເຫັນໄດ້. ເມື່ອລຶບແອັບ ຫຼື ລຶບຂໍ້ມູນເວັບໃນບຣາວເຊີ ຂໍ້ມູນນີ້ຈະຖືກລຶບໄປພ້ອມກັນ.</p>
+
+  <h2>3. ບໍ່ມີການຕິດຕໍ່ກັບເຊີບເວີພາຍນອກ</h2>
+  <p>ແອັບບໍ່ຕິດຕໍ່ກັບເຊີບເວີພາຍນອກ, ເຄື່ອງມືວິເຄາະ, SDK ໂຄສະນາ ຫຼື ບໍລິການເຂົ້າລະບົບສັງຄົມໃດໆ. ແຄດອອບລາຍ (Service Worker) ຂອງເວັບ (PWA) ເກັບໄວ້ໃນເຄື່ອງພຽງແຕ່ໄຟລ໌ຄົງທີ່ຂອງເວັບໄຊຕ໌ດຽວກັນ (ໜ້າແອັບ, ໄອຄອນ, ໄຟລ໌ຕັ້ງຄ່າ).</p>
+
+  <h2>4. ຟັງສຽງ (TTS)</h2>
+  <p>ຟັງສຽງຄຳສັບໃຊ້ລະບົບສັງເຄາະສຽງ (TTS) ທີ່ມາກັບລະບົບປະຕິບັດການຂອງເຄື່ອງ. ແອັບບໍ່ສົ່ງຂໍ້ຄວາມໄປຫາເຊີບເວີໃດໆ; ວິທີການປະມວນຜົນສຽງຂຶ້ນກັບ TTS engine ທີ່ຕັ້ງໄວ້ໃນເຄື່ອງ.</p>
+
+  <h2>5. ສິດການເຂົ້າເຖິງຂອງແອັບ</h2>
+  <p>ແອັບບໍ່ຂໍສິດທີ່ອ່ອນໄຫວ ເຊັ່ນ ລາຍຊື່ຜູ້ຕິດຕໍ່, ຕຳແໜ່ງ, ກ້ອງ, ໄມໂຄຣໂຟນ, ຮູບພາບ. ແອັບ Android ມີພຽງສິດເຂົ້າເຖິງອິນເຕີເນັດເພື່ອໂຫຼດໜ້າແອັບເທົ່ານັ້ນ ແລະ ບໍ່ໄດ້ໃຊ້ສິດນີ້ສົ່ງຂໍ້ມູນການຮຽນໄປໃສ.</p>
+
+  <h2>6. ການໃຫ້ ຫຼື ແບ່ງປັນໃຫ້ບຸກຄົນທີສາມ ແລະ ການໂອນຂ້າມປະເທດ</h2>
+  <p>ເນື່ອງຈາກບໍ່ມີການເກັບຂໍ້ມູນ, ຈຶ່ງບໍ່ມີການໃຫ້, ແບ່ງປັນ ຫຼື ໂອນຂໍ້ມູນໃຫ້ບຸກຄົນທີສາມ ຫຼື ໄປຕ່າງປະເທດ.</p>
+
+  <h2>7. ຂໍ້ມູນສ່ວນຕົວຂອງເດັກ</h2>
+  <p>ແອັບບໍ່ເກັບຂໍ້ມູນສ່ວນຕົວຂອງໃຜ ລວມທັງເດັກ.</p>
+
+  <h2>8. ໄລຍະເວລາເກັບຮັກສາ ແລະ ວິທີລຶບ</h2>
+  <p>ບໍ່ມີຂໍ້ມູນເກັບໄວ້ໃນເຊີບເວີໃດໆ. ທ່ານສາມາດລຶບບັນທຶກການຮຽນໃນເຄື່ອງໄດ້ທຸກເວລາ ໂດຍການລຶບແອັບ (ການຕັ້ງຄ່າ Android → ແອັບ → ລຶບ) ຫຼື ລຶບຂໍ້ມູນເວັບໃນບຣາວເຊີ.</p>
+
+  <h2>9. ການປ່ຽນແປງນະໂຍບາຍ</h2>
+  <p>ຖ້າໃນອະນາຄົດມີຄຸນສົມບັດໃໝ່ (ເຊັ່ນ ເພີ່ມ SDK ໂຄສະນາ ເຊັ່ນ AdMob, ຫຼື ລະບົບບັນຊີ/ຊິງຂໍ້ມູນ) ຂໍ້ມູນທີ່ເກັບອາດປ່ຽນໄປ. ໃນກໍລະນີນັ້ນ ນະໂຍບາຍນີ້ຈະຖືກປັບປຸງ ແລະ ລະບຸວັນທີໃໝ່, ການປ່ຽນແປງສຳຄັນຈະແຈ້ງໃນແອັບ ຫຼື ໜ້າຮ້ານແອັບ. ຂະນະນີ້ (28 ທັນວາ 2026) ຍັງບໍ່ມີ SDK ໂຄສະນາ.</p>
+
+  <h2>10. ກ່ຽວກັບ KIIP</h2>
+  <p>ແອັບນີ້ເປັນແອັບຮຽນພາສາເກົາຫຼີທີ່ສ້າງຂຶ້ນເອງ ບໍ່ມີຄວາມກ່ຽວຂ້ອງ, ການສະໜັບສະໜູນ ຫຼື ການຮັບປະກັນຈາກກະຊວງຍຸຕິທຳ ຫຼື ໜ່ວຍງານ KIIP ໃດໆ.</p>
+
+  <h2>11. ຕິດຕໍ່</h2>
+  <p>ສອບຖາມກ່ຽວກັບນະໂຍບາຍນີ້:</p>
+  <p class="contact">ອີເມວ: <a href="mailto:ruin5600@gmail.com">ruin5600@gmail.com</a></p>
+</section>
+
+<!-- ═══════════════ ไทย ═══════════════ -->
+<section class="doc" data-lang="th" lang="th">
+  <h1>นโยบายความเป็นส่วนตัว</h1>
+  <p class="meta">วันที่มีผล: 28 ธันวาคม 2026 · ใช้กับ: ห้องเรียนเกาหลี·KIIP (แอป Android และเว็บแอป/PWA บน iPhone·PC)</p>
+  <p class="lead">ห้องเรียนเกาหลี·KIIP (“แอป”) เคารพความเป็นส่วนตัวของคุณ นโยบายนี้อธิบายวิธีจัดการข้อมูลและใช้กับทั้งแอป Android และเว็บ (PWA)</p>
+
+  <h2>1. ข้อมูลส่วนบุคคลที่เก็บรวบรวม</h2>
+  <p>แอปไม่เก็บรวบรวมข้อมูลส่วนบุคคลใด ๆ ไม่มีการสมัครสมาชิกหรือเข้าสู่ระบบ แอปไม่ขอหรือบันทึกชื่อ อีเมล เบอร์โทร ที่อยู่ ตำแหน่ง รายชื่อผู้ติดต่อ รูปภาพ รหัสอุปกรณ์ หรือ Advertising ID ใด ๆ</p>
+
+  <h2>2. ข้อมูลที่เก็บไว้ในอุปกรณ์เท่านั้น</h2>
+  <p>เพื่อช่วยการเรียน แอปบันทึกข้อมูลต่อไปนี้ไว้ในพื้นที่จัดเก็บของแอป/เบราว์เซอร์ (localStorage, sessionStorage) บนอุปกรณ์ของคุณเท่านั้น</p>
+  <ul>
+    <li>สถานะบัตรคำ (“จำได้”, “ทบทวน”)</li>
+    <li>ตราการเรียนประจำวัน</li>
+    <li>สถิติสูงสุดของมินิเกม</li>
+    <li>บันทึกข้อที่ตอบผิดในข้อสอบจำลอง</li>
+    <li>สถานะเช็กลิสต์เตรียมสอบ</li>
+    <li>ภาษาที่แสดง (ลาว/ไทย)</li>
+    <li>แท็บที่เปิดล่าสุด (ชั่วคราว)</li>
+  </ul>
+  <p>ข้อมูลนี้ไม่ถูกส่งออกนอกอุปกรณ์และผู้พัฒนาไม่สามารถเห็นได้ จะถูกลบเมื่อถอนการติดตั้งแอปหรือล้างข้อมูลเว็บไซต์ในเบราว์เซอร์</p>
+
+  <h2>3. ไม่มีการติดต่อเซิร์ฟเวอร์ภายนอก</h2>
+  <p>แอปไม่ติดต่อเซิร์ฟเวอร์ภายนอก เครื่องมือวิเคราะห์ SDK โฆษณา หรือบริการเข้าสู่ระบบโซเชียลใด ๆ แคชออฟไลน์ (Service Worker) ของเว็บ (PWA) เก็บเฉพาะไฟล์คงที่ของเว็บไซต์เดียวกัน (หน้าแอป ไอคอน ไฟล์ตั้งค่า) ไว้ในอุปกรณ์</p>
+
+  <h2>4. ฟังเสียง (TTS)</h2>
+  <p>ฟีเจอร์ฟังเสียงคำศัพท์ใช้ระบบสังเคราะห์เสียง (TTS) ของระบบปฏิบัติการในอุปกรณ์ แอปไม่ส่งข้อความไปยังเซิร์ฟเวอร์ใด ๆ วิธีการประมวลผลเสียงขึ้นอยู่กับ TTS engine ที่ตั้งค่าไว้ในอุปกรณ์</p>
+
+  <h2>5. สิทธิ์การเข้าถึงของแอป</h2>
+  <p>แอปไม่ขอสิทธิ์ที่ละเอียดอ่อน เช่น รายชื่อผู้ติดต่อ ตำแหน่ง กล้อง ไมโครโฟน หรือรูปภาพ แอป Android มีเพียงสิทธิ์เข้าถึงอินเทอร์เน็ตเพื่อโหลดหน้าแอปเท่านั้น และไม่ได้ใช้สิทธินั้นส่งข้อมูลการเรียนไปที่ใด</p>
+
+  <h2>6. การให้หรือแบ่งปันแก่บุคคลที่สามและการโอนข้ามประเทศ</h2>
+  <p>เนื่องจากไม่มีการเก็บข้อมูล จึงไม่มีการให้ แบ่งปัน หรือโอนข้อมูลให้บุคคลที่สามหรือไปต่างประเทศ</p>
+
+  <h2>7. ข้อมูลส่วนบุคคลของเด็ก</h2>
+  <p>แอปไม่เก็บข้อมูลส่วนบุคคลของบุคคลใด ๆ รวมทั้งเด็ก</p>
+
+  <h2>8. ระยะเวลาการเก็บรักษาและวิธีลบ</h2>
+  <p>ไม่มีข้อมูลเก็บไว้บนเซิร์ฟเวอร์ใด ๆ คุณสามารถลบบันทึกการเรียนในอุปกรณ์ได้ทุกเมื่อโดยการถอนการติดตั้งแอป (การตั้งค่า Android → แอป → ถอนการติดตั้ง) หรือล้างข้อมูลเว็บไซต์ในเบราว์เซอร์</p>
+
+  <h2>9. การเปลี่ยนแปลงนโยบาย</h2>
+  <p>หากในอนาคตมีฟีเจอร์ใหม่ (เช่น เพิ่ม SDK โฆษณา เช่น AdMob หรือฟีเจอร์บัญชี/ซิงก์ข้อมูล) ข้อมูลที่เก็บอาจเปลี่ยนแปลง ในกรณีนี้นโยบายนี้จะถูกปรับปรุงและระบุวันที่มีผลใหม่ โดยการเปลี่ยนแปลงสำคัญจะแจ้งในแอปหรือหน้าร้านค้า ณ วันที่ 28 ธันวาคม 2026 ยังไม่มี SDK โฆษณา</p>
+
+  <h2>10. เกี่ยวกับ KIIP</h2>
+  <p>แอปนี้สร้างขึ้นอย่างอิสระ ไม่มีความเกี่ยวข้อง ไม่ได้รับการสนับสนุนหรือรับรองจากกระทรวงยุติธรรมเกาหลีหรือหน่วยงาน KIIP ใด ๆ</p>
+
+  <h2>11. ติดต่อ</h2>
+  <p>หากมีคำถามเกี่ยวกับนโยบายนี้:</p>
+  <p class="contact">อีเมล: <a href="mailto:ruin5600@gmail.com">ruin5600@gmail.com</a></p>
+</section>
+
+</main>
+
+<footer>한국어·KIIP 공부방 · com.hongjun.kiipstudy · 개인정보처리방침 v1.0 (2026-12-28)</footer>
+
+<script>
+(function () {
+  var buttons = document.querySelectorAll('.langs button');
+  var docs = document.querySelectorAll('.doc');
+  function show(lang) {
+    if (!lang) return;
+    var ok = false;
+    docs.forEach(function (d) {
+      var on = d.getAttribute('data-lang') === lang;
+      d.classList.toggle('active', on);
+      if (on) ok = true;
+    });
+    if (!ok) return;
+    buttons.forEach(function (b) {
+      b.setAttribute('aria-selected', b.getAttribute('data-lang') === lang ? 'true' : 'false');
+    });
+    document.documentElement.lang = lang;
+    try { history.replaceState(null, '', '?lang=' + lang); } catch (e) {}
+  }
+  buttons.forEach(function (b) {
+    b.addEventListener('click', function () { show(b.getAttribute('data-lang')); });
+  });
+  var q = new URLSearchParams(location.search).get('lang');
+  if (q) show(q);
+})();
+</script>
+</body>
+</html>

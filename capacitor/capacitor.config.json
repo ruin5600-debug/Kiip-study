@@ -1,0 +1,11 @@
+{
+  "appId": "com.hongjun.kiipstudy",
+  "appName": "한국어·KIIP 공부방",
+  "webDir": "../web",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false
+  }
+}

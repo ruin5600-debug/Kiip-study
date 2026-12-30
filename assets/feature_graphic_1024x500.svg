@@ -1,0 +1,200 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="500" viewBox="0 0 1024 500">
+<defs>
+  <linearGradient id="fBg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#FFF9F2"/>
+    <stop offset="0.6" stop-color="#FFF1E4"/>
+    <stop offset="1" stop-color="#FFE6D8"/>
+  </linearGradient>
+  <linearGradient id="badgeShine" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.22"/>
+    <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0"/>
+    <stop offset="1" stop-color="#000000" stop-opacity="0.10"/>
+  </linearGradient>
+  <linearGradient id="phoneBody" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#FFFFFF"/>
+    <stop offset="1" stop-color="#FFF4E8"/>
+  </linearGradient>
+  <linearGradient id="screenBg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#FFF9F2"/>
+    <stop offset="1" stop-color="#FFE9D9"/>
+  </linearGradient>
+  <linearGradient id="cardGrad" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#FFFFFF"/>
+    <stop offset="1" stop-color="#FFFBF6"/>
+  </linearGradient>
+  <filter id="phoneShadow" x="-30%" y="-20%" width="170%" height="150%">
+    <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#9E3320" flood-opacity="0.22"/>
+  </filter>
+  <filter id="cardShadow" x="-20%" y="-20%" width="140%" height="150%">
+    <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#B47846" flood-opacity="0.18"/>
+  </filter>
+  <filter id="iconShadow" x="-30%" y="-30%" width="170%" height="170%">
+    <feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#9E3320" flood-opacity="0.30"/>
+  </filter>
+  <filter id="blurF" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="28"/></filter>
+  <clipPath id="screenClip"><rect x="736" y="56" width="192" height="388" rx="26"/></clipPath>
+  <clipPath id="cardClip"><rect x="748" y="114" width="168" height="212" rx="18"/></clipPath>
+  
+  <linearGradient id="bgGradfi" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#FFF9F2"/>
+    <stop offset="0.55" stop-color="#FFF1E4"/>
+    <stop offset="1" stop-color="#FFE2D3"/>
+  </linearGradient>
+  <radialGradient id="petalGradfi" cx="256" cy="258" r="212" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#FFE5DC"/>
+    <stop offset="0.42" stop-color="#FFA48F"/>
+    <stop offset="0.80" stop-color="#F47A60"/>
+    <stop offset="1" stop-color="#E9583D"/>
+  </radialGradient>
+  <radialGradient id="petalShadefi" cx="256" cy="258" r="160" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.85"/>
+    <stop offset="0.7" stop-color="#FFD9CE" stop-opacity="0.25"/>
+    <stop offset="1" stop-color="#FFD9CE" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="medGradfi" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#FFFFFF"/>
+    <stop offset="0.65" stop-color="#FFF8EF"/>
+    <stop offset="1" stop-color="#FFEBDC"/>
+  </linearGradient>
+  <linearGradient id="ringGradfi" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#FFD98A"/>
+    <stop offset="0.5" stop-color="#F2B84B"/>
+    <stop offset="1" stop-color="#C68A1D"/>
+  </linearGradient>
+  <linearGradient id="gaGradfi" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#D4502F"/>
+    <stop offset="1" stop-color="#9E3320"/>
+  </linearGradient>
+  <linearGradient id="leafGradfi" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#3ED3AE"/>
+    <stop offset="1" stop-color="#128565"/>
+  </linearGradient>
+  <filter id="blurfi" x="-40%" y="-40%" width="180%" height="180%">
+    <feGaussianBlur stdDeviation="10"/>
+  </filter>
+
+  <linearGradient id="bgGradfi" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF9F2"/><stop offset="1" stop-color="#FFE2D3"/></linearGradient>
+</defs>
+
+<!-- background -->
+<rect width="1024" height="500" fill="url(#fBg)"/>
+<circle cx="900" cy="-10" r="290" fill="#F06449" opacity="0.14" filter="url(#blurF)"/>
+<circle cx="30" cy="520" r="250" fill="#18A885" opacity="0.15" filter="url(#blurF)"/>
+<circle cx="620" cy="470" r="130" fill="#F2B84B" opacity="0.16" filter="url(#blurF)"/>
+<circle cx="113" cy="470" r="250" fill="none" stroke="#F06449" stroke-width="2" opacity="0.14"/>
+<circle cx="113" cy="470" r="190" fill="none" stroke="#18A885" stroke-width="2" opacity="0.14"/>
+
+<!-- soft decorative rings (right margin) -->
+<circle cx="1004" cy="60" r="92" fill="none" stroke="#F06449" stroke-width="2.5" opacity="0.35"/>
+<circle cx="1004" cy="60" r="66" fill="#FFE6DF" opacity="0.55"/>
+<circle cx="986" cy="408" r="14" fill="#F2B84B" opacity="0.75"/>
+<circle cx="1002" cy="256" r="7" fill="#18A885" opacity="0.6"/>
+<circle cx="700" cy="86" r="7" fill="#18A885" opacity="0.6"/>
+<circle cx="694" cy="448" r="9" fill="#F06449" opacity="0.5"/>
+<g transform="translate(1000 190) scale(0.9)" fill="#F2B84B" opacity="0.85"><path d="M 0 -18 L 5 -5 L 18 0 L 5 5 L 0 18 L -5 5 L -18 0 L -5 -5 Z"/></g>
+
+<!-- LEFT: three-language titles -->
+<g transform="translate(444 44) scale(0.55) rotate(0)" fill="none"></g>
+<text x="54" y="112" font-family="Noto Sans CJK KR" font-weight="700" font-size="64" fill="#202A35" letter-spacing="-1">한국어·KIIP 공부방</text>
+<text x="54" y="168" font-family="Noto Sans Lao" font-weight="700" font-size="30" fill="#128565">ຫ້ອງຮຽນພາສາເກົາຫຼີ·KIIP</text>
+<text x="54" y="220" font-family="Noto Sans Thai" font-weight="700" font-size="30" fill="#C68A1D">ห้องเรียนเกาหลี·KIIP</text>
+
+<rect x="54" y="248" width="92" height="6" rx="3" fill="#F06449"/>
+<text x="54" y="296" font-family="Noto Sans CJK KR" font-weight="700" font-size="23" fill="#46535F">라오어·태국어로 배우는 KIIP 3~4급 단어·퀴즈</text>
+
+<!-- badges -->
+<rect x="54" y="356" width="149.5" height="54" rx="27" fill="#F06449"/><rect x="54" y="356" width="149.5" height="54" rx="27" fill="url(#badgeShine)"/><text x="128.7" y="392.7" text-anchor="middle" font-family="Noto Sans CJK KR" font-weight="700" font-size="27" fill="#FFFFFF">309단어</text><rect x="217.47" y="356" width="157.5" height="54" rx="27" fill="#18A885"/><rect x="217.47" y="356" width="157.5" height="54" rx="27" fill="url(#badgeShine)"/><text x="296.2" y="392.7" text-anchor="middle" font-family="Noto Sans CJK KR" font-weight="700" font-size="27" fill="#FFFFFF">그림 퀴즈</text><rect x="388.959" y="356" width="226.9" height="54" rx="27" fill="#3E5CD6"/><rect x="388.959" y="356" width="226.9" height="54" rx="27" fill="url(#badgeShine)"/><text x="502.4" y="392.0" text-anchor="middle" font-family="Noto Sans CJK KR" font-weight="700" font-size="25" fill="#FFFFFF">KIIP 3~4급 핵심</text>
+<text x="54" y="452" font-family="Noto Sans CJK KR" font-weight="700" font-size="18" fill="#6A7785">그림 퀴즈 · 미니게임 · 모의고사 · 한글 표 · 시험 체크리스트</text>
+
+<!-- RIGHT: phone mockup -->
+<g filter="url(#phoneShadow)">
+  <rect x="726" y="46" width="212" height="408" rx="34" fill="url(#phoneBody)" stroke="#E9D8C4" stroke-width="2.5"/>
+</g>
+<rect x="736" y="56" width="192" height="388" rx="26" fill="url(#screenBg)"/>
+<g clip-path="url(#screenClip)">
+  <circle cx="922" cy="60" r="70" fill="#F06449" opacity="0.12"/>
+  <circle cx="740" cy="434" r="66" fill="#18A885" opacity="0.13"/>
+
+  <!-- phone header -->
+  <rect x="748" y="70" width="30" height="30" rx="9" fill="#F06449"/>
+  <text x="763" y="92.5" text-anchor="middle" font-family="Noto Sans CJK KR" font-weight="700" font-size="20" fill="#FFFFFF">가</text>
+  <text x="785" y="90.5" font-family="Noto Sans CJK KR" font-weight="700" font-size="12.5" fill="#202A35">한국어·KIIP</text>
+  <rect x="878" y="72" width="38" height="22" rx="11" fill="#FFE6DF"/>
+  <text x="897" y="88" text-anchor="middle" font-family="Noto Sans CJK KR" font-weight="700" font-size="11.5" fill="#8A2A18">KIIP</text>
+
+  <!-- word card -->
+  <g filter="url(#cardShadow)">
+    <rect x="748" y="114" width="168" height="212" rx="18" fill="url(#cardGrad)" stroke="#F0E2D2" stroke-width="1.5"/>
+  </g>
+  <g clip-path="url(#cardClip)">
+    <rect x="748" y="114" width="168" height="6" fill="#F06449" opacity="0.9"/>
+  </g>
+  <text x="832.0" y="160" text-anchor="middle" font-family="Noto Sans CJK KR" font-weight="700" font-size="28" fill="#202A35">안녕하세요</text>
+  <text x="832.0" y="180" text-anchor="middle" font-family="Liberation Sans" font-size="11" fill="#5E6B79">an-nyeong-ha-se-yo</text>
+  <rect x="794" y="196" width="76" height="1.5" fill="#F0E2D2"/>
+  <rect x="810.0" y="210" width="44" height="18" rx="9" fill="#DDF6EE"/>
+  <text x="832.0" y="223.5" text-anchor="middle" font-family="Noto Sans CJK KR" font-weight="700" font-size="10" fill="#0F5D49">ລາວ</text>
+  <text x="832.0" y="257" text-anchor="middle" font-family="Noto Sans Lao" font-weight="700" font-size="22" fill="#128565">ສະບາຍດີ</text>
+  <text x="832.0" y="304" text-anchor="middle" font-family="Noto Sans Thai" font-weight="700" font-size="18" fill="#C68A1D">สวัสดีค่ะ/ครับ</text>
+  <rect x="788" y="310" width="88" height="4" rx="2" fill="#F0E2D2"/>
+
+  <!-- mini tabs -->
+  <rect x="748.0" y="388" width="38.0" height="26" rx="13" fill="#F06449"/><text x="767.0" y="406" text-anchor="middle" font-family="Noto Sans CJK KR" font-weight="700" font-size="11.5" fill="#FFFFFF">낱말</text><text x="809.0" y="406" text-anchor="middle" font-family="Noto Sans CJK KR" font-weight="700" font-size="11.5" fill="#5E6B79">그림</text><text x="851.0" y="406" text-anchor="middle" font-family="Noto Sans CJK KR" font-weight="700" font-size="11.5" fill="#5E6B79">퀴즈</text><text x="893.0" y="406" text-anchor="middle" font-family="Noto Sans CJK KR" font-weight="700" font-size="11.5" fill="#5E6B79">한글</text>
+  <rect x="808.0" y="430" width="48" height="4" rx="2" fill="#DCCDBB"/>
+</g>
+<rect x="736" y="56" width="192" height="388" rx="26" fill="none" stroke="#E9D8C4" stroke-width="1.5"/>
+
+<!-- small plumeria badge on phone top-right corner -->
+<g filter="url(#iconShadow)">
+  <circle cx="948" cy="58" r="40" fill="#FFF9F2"/>
+  <g transform="translate(948 58) scale(0.165) translate(-256 -258)">
+    <g transform="translate(256 258) rotate(-72)"><path d="M 0 0 C -34 -16 -88 -76 -88 -132 C -88 -172 -50 -198 0 -198 C 50 -198 88 -172 88 -132 C 88 -76 34 -16 0 0 Z" fill="url(#petalGradfi)" stroke="#FFE9E1" stroke-width="5"/></g><g transform="translate(256 258) rotate(0)"><path d="M 0 0 C -34 -16 -88 -76 -88 -132 C -88 -172 -50 -198 0 -198 C 50 -198 88 -172 88 -132 C 88 -76 34 -16 0 0 Z" fill="url(#petalGradfi)" stroke="#FFE9E1" stroke-width="5"/></g><g transform="translate(256 258) rotate(72)"><path d="M 0 0 C -34 -16 -88 -76 -88 -132 C -88 -172 -50 -198 0 -198 C 50 -198 88 -172 88 -132 C 88 -76 34 -16 0 0 Z" fill="url(#petalGradfi)" stroke="#FFE9E1" stroke-width="5"/></g><g transform="translate(256 258) rotate(144)"><path d="M 0 0 C -34 -16 -88 -76 -88 -132 C -88 -172 -50 -198 0 -198 C 50 -198 88 -172 88 -132 C 88 -76 34 -16 0 0 Z" fill="url(#petalGradfi)" stroke="#FFE9E1" stroke-width="5"/></g><g transform="translate(256 258) rotate(216)"><path d="M 0 0 C -34 -16 -88 -76 -88 -132 C -88 -172 -50 -198 0 -198 C 50 -198 88 -172 88 -132 C 88 -76 34 -16 0 0 Z" fill="url(#petalGradfi)" stroke="#FFE9E1" stroke-width="5"/></g>
+    <circle cx="256" cy="258" r="70" fill="#FFFFFF" stroke="#F2B84B" stroke-width="12"/>
+  </g>
+</g>
+
+<!-- app icon badge overlapping phone bottom-left corner -->
+<g filter="url(#iconShadow)">
+  <clipPath id="iconClipF"><rect x="626" y="368" width="112" height="112" rx="26"/></clipPath>
+  <g clip-path="url(#iconClipF)">
+    <g transform="translate(626 368) scale(0.218750)">
+      
+  <rect x="0" y="0" width="512" height="512" fill="url(#bgGradfi)"/>
+  <circle cx="470" cy="40" r="170" fill="#F06449" opacity="0.12"/>
+  <circle cx="36" cy="476" r="170" fill="#18A885" opacity="0.13"/>
+  <circle cx="486" cy="486" r="92" fill="#F2B84B" opacity="0.20"/>
+  <circle cx="40" cy="48" r="24" fill="#F2B84B" opacity="0.55"/>
+  <circle cx="80" cy="96" r="11" fill="#F06449" opacity="0.55"/>
+  <circle cx="452" cy="210" r="10" fill="#18A885" opacity="0.55"/>
+  <circle cx="34" cy="208" r="8" fill="#F06449" opacity="0.45"/>
+
+  <g transform="translate(112 470) rotate(-140)">
+    <path d="M 0 0 C 26 -34 86 -40 124 -6 C 90 30 30 32 0 0 Z" fill="url(#leafGradfi)"/>
+    <path d="M 4 0 L 108 -2" stroke="#E6F8F1" stroke-width="4" stroke-linecap="round" opacity="0.75"/>
+  </g>
+  <g transform="translate(402 470) rotate(-40) scale(-1 1)">
+    <path d="M 0 0 C 26 -34 86 -40 124 -6 C 90 30 30 32 0 0 Z" fill="url(#leafGradfi)"/>
+    <path d="M 4 0 L 108 -2" stroke="#E6F8F1" stroke-width="4" stroke-linecap="round" opacity="0.75"/>
+  </g>
+<circle cx="256" cy="264" r="188" fill="#9E3320" opacity="0.16" filter="url(#blurfi)"/>
+<g transform="translate(256 258) rotate(-72)"><path d="M 0 0 C -34 -16 -88 -76 -88 -132 C -88 -172 -50 -198 0 -198 C 50 -198 88 -172 88 -132 C 88 -76 34 -16 0 0 Z" fill="url(#petalGradfi)" stroke="#FFE9E1" stroke-width="5" stroke-linejoin="round"/><path d="M 0 0 C -34 -16 -88 -76 -88 -132 C -88 -172 -50 -198 0 -198 C 50 -198 88 -172 88 -132 C 88 -76 34 -16 0 0 Z" fill="url(#petalShadefi)" opacity="0.55" transform="rotate(8) scale(0.72) translate(0 -8)"/></g>
+<g transform="translate(256 258) rotate(0)"><path d="M 0 0 C -34 -16 -88 -76 -88 -132 C -88 -172 -50 -198 0 -198 C 50 -198 88 -172 88 -132 C 88 -76 34 -16 0 0 Z" fill="url(#petalGradfi)" stroke="#FFE9E1" stroke-width="5" stroke-linejoin="round"/><path d="M 0 0 C -34 -16 -88 -76 -88 -132 C -88 -172 -50 -198 0 -198 C 50 -198 88 -172 88 -132 C 88 -76 34 -16 0 0 Z" fill="url(#petalShadefi)" opacity="0.55" transform="rotate(8) scale(0.72) translate(0 -8)"/></g>
+<g transform="translate(256 258) rotate(72)"><path d="M 0 0 C -34 -16 -88 -76 -88 -132 C -88 -172 -50 -198 0 -198 C 50 -198 88 -172 88 -132 C 88 -76 34 -16 0 0 Z" fill="url(#petalGradfi)" stroke="#FFE9E1" stroke-width="5" stroke-linejoin="round"/><path d="M 0 0 C -34 -16 -88 -76 -88 -132 C -88 -172 -50 -198 0 -198 C 50 -198 88 -172 88 -132 C 88 -76 34 -16 0 0 Z" fill="url(#petalShadefi)" opacity="0.55" transform="rotate(8) scale(0.72) translate(0 -8)"/></g>
+<g transform="translate(256 258) rotate(144)"><path d="M 0 0 C -34 -16 -88 -76 -88 -132 C -88 -172 -50 -198 0 -198 C 50 -198 88 -172 88 -132 C 88 -76 34 -16 0 0 Z" fill="url(#petalGradfi)" stroke="#FFE9E1" stroke-width="5" stroke-linejoin="round"/><path d="M 0 0 C -34 -16 -88 -76 -88 -132 C -88 -172 -50 -198 0 -198 C 50 -198 88 -172 88 -132 C 88 -76 34 -16 0 0 Z" fill="url(#petalShadefi)" opacity="0.55" transform="rotate(8) scale(0.72) translate(0 -8)"/></g>
+<g transform="translate(256 258) rotate(216)"><path d="M 0 0 C -34 -16 -88 -76 -88 -132 C -88 -172 -50 -198 0 -198 C 50 -198 88 -172 88 -132 C 88 -76 34 -16 0 0 Z" fill="url(#petalGradfi)" stroke="#FFE9E1" stroke-width="5" stroke-linejoin="round"/><path d="M 0 0 C -34 -16 -88 -76 -88 -132 C -88 -172 -50 -198 0 -198 C 50 -198 88 -172 88 -132 C 88 -76 34 -16 0 0 Z" fill="url(#petalShadefi)" opacity="0.55" transform="rotate(8) scale(0.72) translate(0 -8)"/></g>
+  <g transform="translate(444 122) scale(1.15)" fill="#F2B84B" opacity="0.95"><path d="M 0 -18 L 5 -5 L 18 0 L 5 5 L 0 18 L -5 5 L -18 0 L -5 -5 Z"/></g>
+  <g transform="translate(72 140) scale(0.8)" fill="#FFFFFF" opacity="0.95"><path d="M 0 -18 L 5 -5 L 18 0 L 5 5 L 0 18 L -5 5 L -18 0 L -5 -5 Z"/></g>
+  <g transform="translate(436 384) scale(0.7)" fill="#FFFFFF" opacity="0.9"><path d="M 0 -18 L 5 -5 L 18 0 L 5 5 L 0 18 L -5 5 L -18 0 L -5 -5 Z"/></g>
+
+  <circle cx="256" cy="258" r="118" fill="#9E3320" opacity="0.20" filter="url(#blurfi)"/>
+  <circle cx="256" cy="258" r="108" fill="url(#medGradfi)"/>
+  <circle cx="256" cy="258" r="108" fill="none" stroke="url(#ringGradfi)" stroke-width="10"/>
+  <circle cx="256" cy="258" r="95" fill="none" stroke="#FFFFFF" stroke-width="2" opacity="0.7"/>
+  <text x="256" y="323.2" text-anchor="middle" font-family="Noto Sans CJK KR" font-weight="700"
+        font-size="168" fill="url(#gaGradfi)">가</text>
+
+    </g>
+  </g>
+  <rect x="626" y="368" width="112" height="112" rx="26" fill="none" stroke="#FFFFFF" stroke-width="3" opacity="0.9"/>
+</g>
+</svg>

@@ -1,0 +1,29 @@
+{
+  "name": "한국어·KIIP 공부방",
+  "short_name": "한국어 공부방",
+  "description": "라오어·태국어로 배우는 KIIP 3~4급 한국어 309단어 — 낱말 카드, 그림 퀴즈, PBT·CBT 모의고사, OX, 구술 연습",
+  "id": "./",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "lang": "ko",
+  "dir": "ltr",
+  "background_color": "#FFF9F2",
+  "theme_color": "#FFF9F2",
+  "categories": ["education", "books"],
+  "icons": [
+    {
+      "src": "icon_192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon_512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
