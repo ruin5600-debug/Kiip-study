@@ -9,8 +9,8 @@
 <title>개인정보처리방침 · 한국어·KIIP 공부방</title>
 <!--
   한국어·KIIP 공부방 — 개인정보처리방침 (한·영·로·태 4개 언어)
-  · 앱 버전: 2.0 (com.hongjun.kiipstudy)
-  · 시행일: 2026-12-28
+  · 앱 버전: 8.1.0 (com.hongjun.kiipstudy)
+  · 시행일: 2026-12-30 (v1.1: §2 저장 항목·§3 호스팅/TTS 안내 보강)
   · 공개 전 확인: 아래 각 언어 "문의" 항목의 ruin5600@gmail.com 자리표시자를
     실제 연락 받을 이메일 주소로 바꿔 주세요. (4곳)
   · 나중에 광고(AdMob 등) SDK나 계정/동기화 기능을 추가하면 이 문서를 반드시 갱신하세요.
@@ -91,7 +91,7 @@
       <div class="logo" aria-hidden="true">가</div>
       <div>
         <p class="app">한국어·KIIP 공부방</p>
-        <p class="pkg">com.hongjun.kiipstudy · v2.0 · 2026-12-28</p>
+        <p class="pkg">com.hongjun.kiipstudy · v8.1.0 · 2026-12-30</p>
       </div>
     </div>
     <div class="subtitle">개인정보처리방침 · Privacy Policy · ນະໂຍບາຍຄວາມເປັນສ່ວນຕົວ · นโยบายความเป็นส่วนตัว</div>
@@ -109,7 +109,7 @@
 <!-- ═══════════════ 한국어 ═══════════════ -->
 <section class="doc active" data-lang="ko" lang="ko">
   <h1>개인정보처리방침</h1>
-  <p class="meta">시행일: 2026년 12월 28일 · 적용 대상: 한국어·KIIP 공부방 (Android 앱, iPhone·PC 웹앱/PWA)</p>
+  <p class="meta">시행일: 2026년 12월 30일 · 적용 대상: 한국어·KIIP 공부방 (Android 앱, iPhone·PC 웹앱/PWA)</p>
   <p class="lead">한국어·KIIP 공부방(이하 “앱”)은 여러분의 개인정보를 소중히 여기며, 아래와 같이 정보를 처리합니다. 이 방침은 Android 앱과 웹(PWA) 버전 모두에 적용됩니다.</p>
 
   <h2>1. 수집하는 개인정보</h2>
@@ -119,17 +119,22 @@
   <p>학습 편의를 위해 아래 정보를 사용자 기기의 앱/브라우저 저장소(localStorage, sessionStorage)에만 저장합니다.</p>
   <ul>
     <li>낱말 카드 학습 상태(‘외웠어요’, ‘다시 보기’)</li>
-    <li>오늘의 학습 스탬프</li>
+    <li>오늘의 학습 스탬프, 연속 학습일(streak), 오늘 목표</li>
     <li>미니게임 최고 기록</li>
     <li>모의퀴즈 오답 기록</li>
     <li>시험 준비 체크리스트 체크 상태</li>
-    <li>화면 표시 언어(라오어/태국어)</li>
+    <li>⭐ 학습 포인트(포인트 잔액과 지급 기록)</li>
+    <li>문제팩 필터 선택(전체 / 기본 핵심 / 확장팩 1~3)</li>
+    <li>한글 요리 연구소 도감(발견한 요리)과 입력 모드(자모 조합 / 재료 카드)</li>
+    <li>한글 손글씨 따라쓰기 완료 표시(자모 24글자별)</li>
+    <li>모의고사 진행 중 답안과 남은 시간(새로고침 후 이어서 풀기)</li>
+    <li>화면 표시 언어(라오어/태국어/한국어)와 화면 테마(라이트/다크)</li>
     <li>마지막으로 보던 탭(임시 저장)</li>
   </ul>
   <p>이 정보는 기기 밖으로 전송되지 않으며 운영자도 볼 수 없습니다. 앱을 삭제하거나 브라우저의 사이트 데이터를 지우면 함께 삭제됩니다.</p>
 
   <h2>3. 외부 서버 통신 없음</h2>
-  <p>앱은 외부 서버, 분석 도구, 광고 SDK, 소셜 로그인 서비스와 통신하지 않습니다. 웹(PWA) 버전의 오프라인 캐시(Service Worker)는 같은 웹사이트의 정적 파일(앱 화면, 아이콘, 설정 파일)만 기기에 저장합니다.</p>
+  <p>앱은 외부 서버, 분석 도구, 광고 SDK, 소셜 로그인 서비스와 통신하지 않습니다. 웹(PWA) 버전은 정적 GitHub Pages 호스팅으로 제공되며 개발자가 운영하는 별도 서버가 없습니다. 오프라인 캐시(Service Worker)는 같은 웹사이트의 정적 파일(앱 화면, 아이콘, 설정 파일)만 기기에 저장하고, 이 앱의 옛 캐시만 갱신합니다. 소리 듣기(TTS)는 기기 운영체제의 TTS 기능을 이용하며, 학습 기록을 받는 개발자 서버는 없습니다.</p>
 
   <h2>4. 소리 듣기(TTS)</h2>
   <p>단어 발음 듣기 기능은 기기의 운영체제가 제공하는 음성 합성(TTS) 기능을 이용합니다. 앱은 발음할 텍스트를 별도 서버로 보내지 않으며, 음성 처리 방식은 기기 설정에 등록된 TTS 엔진을 따릅니다.</p>
@@ -160,7 +165,7 @@
 <!-- ═══════════════ English ═══════════════ -->
 <section class="doc" data-lang="en" lang="en">
   <h1>Privacy Policy</h1>
-  <p class="meta">Effective date: December 28, 2026 · Applies to: Korean·KIIP Study Room (Android app, iPhone/PC web app / PWA)</p>
+  <p class="meta">Effective date: December 30, 2026 · Applies to: Korean·KIIP Study Room (Android app, iPhone/PC web app / PWA)</p>
   <p class="lead">Korean·KIIP Study Room (“the App”) respects your privacy. This policy explains how the App handles information and applies to both the Android app and the web (PWA) version.</p>
 
   <h2>1. Information we collect</h2>
@@ -170,17 +175,22 @@
   <p>To support your study, the App saves the following only in your device’s app/browser storage (localStorage, sessionStorage):</p>
   <ul>
     <li>Word card status (“known”, “review”)</li>
-    <li>Daily study stamps</li>
+    <li>Daily study stamps, study streak and daily goal</li>
     <li>Mini-game high scores</li>
     <li>Mock quiz wrong-answer records</li>
     <li>Exam-prep checklist checks</li>
-    <li>Display language (Lao/Thai)</li>
+    <li>⭐ Learning points (balance and award records)</li>
+    <li>Question pack filter (all / core / expansion packs 1–3)</li>
+    <li>Hangul Kitchen collection book (discovered dishes) and input mode (jamo composer / ingredient cards)</li>
+    <li>Korean handwriting tracing completion (per letter, 24 jamo)</li>
+    <li>In-progress mock exam answers and remaining time (to resume after a refresh)</li>
+    <li>Display language (Lao/Thai/Korean) and screen theme (light/dark)</li>
     <li>The last tab you had open (temporary)</li>
   </ul>
   <p>This information never leaves your device and cannot be seen by the developer. It is deleted when you uninstall the App or clear the website’s data in your browser.</p>
 
   <h2>3. No communication with external servers</h2>
-  <p>The App does not communicate with any external server, analytics tool, advertising SDK, or social login service. The offline cache (Service Worker) of the web (PWA) version stores only static files of the same website (app screen, icons, configuration files) on your device.</p>
+  <p>The App does not communicate with any external server, analytics tool, advertising SDK, or social login service. The web (PWA) version is served from static GitHub Pages hosting, with no developer-run server. Its offline cache (Service Worker) stores only static files of the same website (app screen, icons, configuration files) on your device and only refreshes this app's own old caches. Listen/TTS uses your device's built-in OS text-to-speech, and no developer server receives learning records.</p>
 
   <h2>4. Listen feature (TTS)</h2>
   <p>The word pronunciation feature uses text-to-speech (TTS) provided by your device’s operating system. The App does not send any text to a separate server; how speech is processed depends on the TTS engine configured on your device.</p>
@@ -211,7 +221,7 @@
 <!-- ═══════════════ ລາວ ═══════════════ -->
 <section class="doc" data-lang="lo" lang="lo">
   <h1>ນະໂຍບາຍຄວາມເປັນສ່ວນຕົວ</h1>
-  <p class="meta">ວັນທີໃຊ້ບັງຄັບ: 28 ທັນວາ 2026 · ໃຊ້ກັບ: ຫ້ອງຮຽນພາສາເກົາຫຼີ·KIIP (ແອັບ Android ແລະ ເວັບແອັບ/PWA ໃນ iPhone·PC)</p>
+  <p class="meta">ວັນທີໃຊ້ບັງຄັບ: 30 ທັນວາ 2026 · ໃຊ້ກັບ: ຫ້ອງຮຽນພາສາເກົາຫຼີ·KIIP (ແອັບ Android ແລະ ເວັບແອັບ/PWA ໃນ iPhone·PC)</p>
   <p class="lead">ຫ້ອງຮຽນພາສາເກົາຫຼີ·KIIP (ຕໍ່ໄປນີ້ເອີ້ນວ່າ “ແອັບ”) ເຄົາລົບຄວາມເປັນສ່ວນຕົວຂອງທ່ານ. ນະໂຍບາຍນີ້ອະທິບາຍວິທີການຈັດການຂໍ້ມູນ ແລະ ໃຊ້ໄດ້ທັງແອັບ Android ແລະ ເວັບ (PWA).</p>
 
   <h2>1. ຂໍ້ມູນສ່ວນຕົວທີ່ເກັບກຳ</h2>
@@ -221,17 +231,22 @@
   <p>ເພື່ອອຳນວຍການຮຽນ, ແອັບເກັບຂໍ້ມູນຕໍ່ໄປນີ້ໄວ້ໃນພື້ນທີ່ເກັບຂອງແອັບ/ບຣາວເຊີ (localStorage, sessionStorage) ໃນເຄື່ອງຂອງທ່ານເທົ່ານັ້ນ:</p>
   <ul>
     <li>ສະຖານະບັດຄຳສັບ (“ຈຳໄດ້”, “ທົບທວນ”)</li>
-    <li>ສະມາຄັນການຮຽນປະຈຳວັນ</li>
+    <li>ສະມາຄັນການຮຽນປະຈຳວັນ, ສາຍຮຽນຕໍ່ເນື່ອງ (streak) ແລະ ເປົ້າໝາຍປະຈຳວັນ</li>
     <li>ສະຖິຕິສູງສຸດຂອງເກມນ້ອຍ</li>
     <li>ບັນທຶກຂໍ້ທີ່ຕອບຜິດໃນຂໍ້ສອບຈຳລອງ</li>
     <li>ສະຖານະລາຍການກວດສອບກຽມສອບ</li>
-    <li>ພາສາທີ່ສະແດງ (ລາວ/ໄທ)</li>
+    <li>⭐ ຄະແນນການຮຽນ (ຍອດຄະແນນ ແລະ ບັນທຶກການໄດ້ຮັບ)</li>
+    <li>ຕົວກອງຊຸດຂໍ້ສອບ (ທັງໝົດ / ຊຸດຫຼັກ / ຊຸດຂະຫຍາຍ 1~3)</li>
+    <li>ປຶ້ມສະສົມຂອງຫ້ອງທົດລອງອາຫານເກົາຫຼີ (ອາຫານທີ່ຄົ້ນພົບ) ແລະ ໂໝດປ້ອນ (ປະກອບຕົວອັກສອນ / ບັດສ່ວນປະກອບ)</li>
+    <li>ໝາຍການຝຶກຂຽນ ຮັງກຶລດ້ວຍມືສຳເລັດ (ຕໍ່ຕົວອັກສອນ 24 ຕົວ)</li>
+    <li>ຄຳຕອບ ແລະ ເວລາທີ່ເຫຼືອຂອງຂໍ້ສອບຈຳລອງທີ່ກຳລັງເຮັດ (ເພື່ອຫຼິ້ນຕໍ່ຫຼັງຣີໂຫຼດ)</li>
+    <li>ພາສາທີ່ສະແດງ (ລາວ/ໄທ/ເກົາຫຼີ) ແລະ ທີມຂອງໜ້າຈໍ (ແຈ້ງ/ມືດ)</li>
     <li>ແທັບທີ່ເປີດຫຼ້າສຸດ (ຊົ່ວຄາວ)</li>
   </ul>
   <p>ຂໍ້ມູນນີ້ບໍ່ຖືກສົ່ງອອກນອກເຄື່ອງ ແລະ ຜູ້ພັດທະນາກໍບໍ່ສາມາດເຫັນໄດ້. ເມື່ອລຶບແອັບ ຫຼື ລຶບຂໍ້ມູນເວັບໃນບຣາວເຊີ ຂໍ້ມູນນີ້ຈະຖືກລຶບໄປພ້ອມກັນ.</p>
 
   <h2>3. ບໍ່ມີການຕິດຕໍ່ກັບເຊີບເວີພາຍນອກ</h2>
-  <p>ແອັບບໍ່ຕິດຕໍ່ກັບເຊີບເວີພາຍນອກ, ເຄື່ອງມືວິເຄາະ, SDK ໂຄສະນາ ຫຼື ບໍລິການເຂົ້າລະບົບສັງຄົມໃດໆ. ແຄດອອບລາຍ (Service Worker) ຂອງເວັບ (PWA) ເກັບໄວ້ໃນເຄື່ອງພຽງແຕ່ໄຟລ໌ຄົງທີ່ຂອງເວັບໄຊຕ໌ດຽວກັນ (ໜ້າແອັບ, ໄອຄອນ, ໄຟລ໌ຕັ້ງຄ່າ).</p>
+  <p>ແອັບບໍ່ຕິດຕໍ່ກັບເຊີບເວີພາຍນອກ, ເຄື່ອງມືວິເຄາະ, SDK ໂຄສະນາ ຫຼື ບໍລິການເຂົ້າລະບົບສັງຄົມໃດໆ. ເວັບ (PWA) ເປັນເວັບສະຖິຕິທີ່ໂຮສຢູ່ GitHub Pages ບໍ່ມີເຊີບເວີຂອງຜູ້ພັດທະນາ. ແຄດອອບລາຍ (Service Worker) ເກັບໄວ້ໃນເຄື່ອງພຽງແຕ່ໄຟລ໌ຄົງທີ່ຂອງເວັບໄຊຕ໌ດຽວກັນ (ໜ້າແອັບ, ໄອຄອນ, ໄຟລ໌ຕັ້ງຄ່າ) ແລະ ປັບປຸງພຽງແຄດເກົ່າຂອງແອັບນີ້ເທົ່ານັ້ນ. ການຟັງສຽງ (TTS) ໃຊ້ TTS ຂອງລະບົບປະຕິບັດການໃນເຄື່ອງ ແລະ ບໍ່ມີການສົ່ງບັນທຶກການຮຽນໄປຫາເຊີບເວີຂອງຜູ້ພັດທະນາ.</p>
 
   <h2>4. ຟັງສຽງ (TTS)</h2>
   <p>ຟັງສຽງຄຳສັບໃຊ້ລະບົບສັງເຄາະສຽງ (TTS) ທີ່ມາກັບລະບົບປະຕິບັດການຂອງເຄື່ອງ. ແອັບບໍ່ສົ່ງຂໍ້ຄວາມໄປຫາເຊີບເວີໃດໆ; ວິທີການປະມວນຜົນສຽງຂຶ້ນກັບ TTS engine ທີ່ຕັ້ງໄວ້ໃນເຄື່ອງ.</p>
@@ -262,7 +277,7 @@
 <!-- ═══════════════ ไทย ═══════════════ -->
 <section class="doc" data-lang="th" lang="th">
   <h1>นโยบายความเป็นส่วนตัว</h1>
-  <p class="meta">วันที่มีผล: 28 ธันวาคม 2026 · ใช้กับ: ห้องเรียนเกาหลี·KIIP (แอป Android และเว็บแอป/PWA บน iPhone·PC)</p>
+  <p class="meta">วันที่มีผล: 30 ธันวาคม 2026 · ใช้กับ: ห้องเรียนเกาหลี·KIIP (แอป Android และเว็บแอป/PWA บน iPhone·PC)</p>
   <p class="lead">ห้องเรียนเกาหลี·KIIP (“แอป”) เคารพความเป็นส่วนตัวของคุณ นโยบายนี้อธิบายวิธีจัดการข้อมูลและใช้กับทั้งแอป Android และเว็บ (PWA)</p>
 
   <h2>1. ข้อมูลส่วนบุคคลที่เก็บรวบรวม</h2>
@@ -272,17 +287,22 @@
   <p>เพื่อช่วยการเรียน แอปบันทึกข้อมูลต่อไปนี้ไว้ในพื้นที่จัดเก็บของแอป/เบราว์เซอร์ (localStorage, sessionStorage) บนอุปกรณ์ของคุณเท่านั้น</p>
   <ul>
     <li>สถานะบัตรคำ (“จำได้”, “ทบทวน”)</li>
-    <li>ตราการเรียนประจำวัน</li>
+    <li>ตราการเรียนประจำวัน สตรีคการเรียนต่อเนื่อง และเป้าหมายรายวัน</li>
     <li>สถิติสูงสุดของมินิเกม</li>
     <li>บันทึกข้อที่ตอบผิดในข้อสอบจำลอง</li>
     <li>สถานะเช็กลิสต์เตรียมสอบ</li>
-    <li>ภาษาที่แสดง (ลาว/ไทย)</li>
+    <li>⭐ คะแนนการเรียน (ยอดคะแนนและบันทึกการได้รับ)</li>
+    <li>ตัวกรองชุดข้อสอบ (ทั้งหมด / ชุดหลัก / ชุดเสริม 1~3)</li>
+    <li>สมุดสะสมของห้องทดลองอาหารเกาหลี (เมนูที่ค้นพบ) และโหมดป้อน (ประกอบตัวอักษร / การ์ดวัตถุดิบ)</li>
+    <li>เครื่องหมายฝึกเขียนฮันกึลด้วยมือสำเร็จ (ต่อตัวอักษร 24 ตัว)</li>
+    <li>คำตอบและเวลาที่เหลือของข้อสอบจำลองที่กำลังทำ (ทำต่อหลังรีโหลด)</li>
+    <li>ภาษาที่แสดง (ลาว/ไทย/เกาหลี) และธีมหน้าจอ (สว่าง/มืด)</li>
     <li>แท็บที่เปิดล่าสุด (ชั่วคราว)</li>
   </ul>
   <p>ข้อมูลนี้ไม่ถูกส่งออกนอกอุปกรณ์และผู้พัฒนาไม่สามารถเห็นได้ จะถูกลบเมื่อถอนการติดตั้งแอปหรือล้างข้อมูลเว็บไซต์ในเบราว์เซอร์</p>
 
   <h2>3. ไม่มีการติดต่อเซิร์ฟเวอร์ภายนอก</h2>
-  <p>แอปไม่ติดต่อเซิร์ฟเวอร์ภายนอก เครื่องมือวิเคราะห์ SDK โฆษณา หรือบริการเข้าสู่ระบบโซเชียลใด ๆ แคชออฟไลน์ (Service Worker) ของเว็บ (PWA) เก็บเฉพาะไฟล์คงที่ของเว็บไซต์เดียวกัน (หน้าแอป ไอคอน ไฟล์ตั้งค่า) ไว้ในอุปกรณ์</p>
+  <p>แอปไม่ติดต่อเซิร์ฟเวอร์ภายนอก เครื่องมือวิเคราะห์ SDK โฆษณา หรือบริการเข้าสู่ระบบโซเชียลใด ๆ เว็บ (PWA) เป็นเว็บไซต์ static ที่โฮสต์บน GitHub Pages ไม่มีเซิร์ฟเวอร์ของผู้พัฒนา แคชออฟไลน์ (Service Worker) เก็บเฉพาะไฟล์คงที่ของเว็บไซต์เดียวกัน (หน้าแอป ไอคอน ไฟล์ตั้งค่า) ไว้ในอุปกรณ์ และรีเฟรชเฉพาะแคชเก่าของแอปนี้เท่านั้น การฟังเสียง (TTS) ใช้ TTS ของระบบปฏิบัติการในอุปกรณ์ และไม่มีเซิร์ฟเวอร์ของผู้พัฒนาที่รับบันทึกการเรียน</p>
 
   <h2>4. ฟังเสียง (TTS)</h2>
   <p>ฟีเจอร์ฟังเสียงคำศัพท์ใช้ระบบสังเคราะห์เสียง (TTS) ของระบบปฏิบัติการในอุปกรณ์ แอปไม่ส่งข้อความไปยังเซิร์ฟเวอร์ใด ๆ วิธีการประมวลผลเสียงขึ้นอยู่กับ TTS engine ที่ตั้งค่าไว้ในอุปกรณ์</p>
@@ -312,7 +332,7 @@
 
 </main>
 
-<footer>한국어·KIIP 공부방 · com.hongjun.kiipstudy · 개인정보처리방침 v1.0 (2026-12-28)</footer>
+<footer>한국어·KIIP 공부방 · com.hongjun.kiipstudy · 개인정보처리방침 v1.1 (2026-12-30)</footer>
 
 <script>
 (function () {

@@ -7,7 +7,7 @@
  *    CACHE_VERSION과 PRECACHE 목록을 갱신하세요 (수동 수정 시 버전만 올려도 됨)
  *  - Capacitor 네이티브 앱에서는 index.html이 등록을 건너뜀
  */
-var CACHE_VERSION = 'kiip-study-v8.0-a761b90e';
+var CACHE_VERSION = 'kiip-study-v8.1.0-330f1ce5';
 var PRECACHE = [
   './',
   './index.html',
@@ -95,7 +95,9 @@ self.addEventListener('activate', function (event) {
   event.waitUntil(
     caches.keys().then(function (keys) {
       return Promise.all(keys.map(function (key) {
-        if (key !== CACHE_VERSION) return caches.delete(key);
+        /* v8.1: 이 앱(kiip-study- 접두사)의 옛 캐시만 지운다.
+           같은 출처(ruin5600-debug.github.io)의 다른 앱 캐시는 건드리지 않는다. */
+        if (key !== CACHE_VERSION && key.indexOf('kiip-study-') === 0) return caches.delete(key);
         return null;
       }));
     }).then(function () {

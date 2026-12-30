@@ -4,10 +4,10 @@ Play Console **스토어 등록정보 → 기본 스토어 등록정보 번역(�
 
 | 언어 | 앱 이름 (30자) | 간단 설명 (80자) | 자세한 설명 (4000자) |
 |---|---|---|---|
-| 한국어 (기본 언어) | 12자 | 56자 | 1349자 |
-| English | 22자 | 78자 | 2586자 |
-| ພາສາລາວ (Lao) | 23자 | 62자 | 1613자 |
-| ภาษาไทย (Thai) | 20자 | 73자 | 1674자 |
+| 한국어 (기본 언어) | 12자 | 56자 | 1697자 |
+| English | 22자 | 78자 | 3275자 |
+| ພາສາລາວ (Lao) | 23자 | 62자 | 2195자 |
+| ภาษาไทย (Thai) | 20자 | 73자 | 2233자 |
 
 > 길이는 Unicode 문자 수(python `len`) 기준으로 검증했습니다. 스토어 추가 입력물: 앱 아이콘 `assets/icon_512.png` (512×512), 상단 그래픽 `assets/feature_graphic_1024x500.png` (1024×500), 휴대전화 스크린샷 최소 2장(실제 앱 화면 캡처).
 
@@ -27,7 +27,7 @@ Play Console **스토어 등록정보 → 기본 스토어 등록정보 번역(�
 라오어·태국어로 배우는 KIIP 3~4급 한국어 309단어. 그림 퀴즈·모의고사·오프라인, 광고 없음
 ```
 
-### 자세한 설명 — 1349/4000자
+### 자세한 설명 — 1697/4000자
 
 ```text
 🇰🇷 한국어·KIIP 공부방 — 라오어·태국어로 배우는 KIIP 3~4급 한국어 단어장
@@ -41,16 +41,23 @@ Play Console **스토어 등록정보 → 기본 스토어 등록정보 번역(�
 · 시간·날짜·숫자 (28) · 은행·관공서·행정 (26) · KIIP 3급 핵심 (26) · KIIP 4급 핵심 (27)
 단어마다 한국어 · 발음(로마자) · 라오어 · 태국어 · 3개 국어 예문 · 그림(일러스트·이모지)이 함께 들어 있어요.
 
+🗂️ 전체 문제풀 562문항 (객관식 324 · OX 160 · 단답형 8 · 구술 70)
+· 기본 핵심 팩 + 확장팩 1·2·3(각 100문항) — 문제팩 필터로 골라서 학습
+· 모든 문제에 3개 국어 해설, 힌트, 오답노트와 영역별(13개) 약점 분석
+
 🎮 지루할 틈 없는 학습 모드
 · 낱말 카드 — 카드를 넘기며 '외웠어요 / 다시 보기'로 나만의 복습 목록 만들기
-· 그림 퀴즈 — 그림(일러스트)을 보고 뜻을 떠올리는 직관 학습
+· 그림 퀴즈 — 그림(일러스트)을 보고 뜻을 떠올리는 직관 학습 (591문항)
 · 미니게임 — 짝맞추기 스피드, 60초 OX 타임어택
-· KIIP 객관식 124문항 · OX 100문항 — 3개 국어 해설, 힌트, 오답노트와 약점 분석
-· PBT·CBT 실전 모의고사 — 50문항 60분 / 25문항 30분, 타이머·OMR·예상 점수
-· 구술 연습 — 자주 나오는 질문 30문항, 질문 TTS, 글자 숨기기, 3단계 모범 답안
+· KIIP 객관식 324문항 · OX 160문항 · 단답형 8문항 — 3개 국어 해설, 힌트, 오답노트와 약점 분석
+· PBT·CBT 실전 모의고사 — 50문항 60분 / 25문항 30분, 남은 시간·OMR·예상 점수, 진행 중인 답안 자동 저장
+· 구술 연습 — 자주 나오는 질문 70문항, 질문 TTS, 글자 숨기기, 예시 답안·모범 답안
+· 🎲 윷놀이 OX — 전통 29칸 윷판을 돌며 OX 퀴즈 풀기 (혼자 하기 · 둘이 하기)
+· 🍳 한글 요리 연구소 — 재료 45종을 골라 자모 조합으로 대표 한식 16종·가상 괴식 24종 만들기, 도감 40종
+· ✍️ 한글 손글씨 따라쓰기 — 자음 14개와 모음 10개, 24글자의 획순을 보고 손가락으로 따라 쓰기
 · 오늘 목표와 연속 학습일(스트릭), 0.75배 느린 발음 토글
 · 한글 표 — 한글 자음 14개와 모음 10개를 한눈에
-· 시험 준비 — D-Day 카운트다운과 8가지 준비물 체크리스트
+· 시험 준비 — 8가지 준비물 체크리스트
 
 🔊 기기의 음성 합성(TTS) 기능으로 단어를 소리 내어 읽어 줍니다.
 
@@ -91,7 +98,7 @@ Korean·KIIP Study Room
 Learn 309 Korean words for KIIP 3–4 with Lao & Thai. Quizzes, offline, no ads.
 ```
 
-### 자세한 설명 — 2586/4000자
+### 자세한 설명 — 3275/4000자
 
 ```text
 🇰🇷 Korean·KIIP Study Room — Korean vocabulary for KIIP Levels 3–4, explained in Lao and Thai
@@ -104,16 +111,23 @@ A free, ad-free Korean study app for learners from Laos and Thailand preparing f
 · Time, dates & numbers (28) · Banks & public offices (26) · KIIP Level 3 essentials (26) · KIIP Level 4 essentials (27)
 Every card includes the Korean word, romanized pronunciation, Lao meaning, Thai meaning, a three-language example sentence and a picture cue.
 
+🗂️ 562 questions in total (324 multiple-choice · 160 true/false · 8 short-answer · 70 speaking)
+· Core pack + Expansion packs 1–3 (100 questions each), with a question-pack filter
+· Trilingual explanations, hints, wrong-answer notes and weak-area analysis across 13 domains
+
 🎮 Study modes you can actually stick with
 · Word cards — flip, listen, and mark words as "known" or "review" to build your own review list
-· Picture quiz — guess the meaning from the picture
+· Picture quiz — guess the meaning from the picture (591 items)
 · Mini games — pair-matching sprint and a 60-second True/False challenge
-· KIIP question bank — 124 multiple-choice and 100 true/false questions with trilingual explanations, hints and wrong-answer notes
-· PBT·CBT mock exams — 50 questions / 60 min and 25 questions / 30 min, timer, OMR grid and estimated score
-· Speaking practice — 30 frequent questions, question TTS, hide-text mode and 3 answer levels
+· KIIP question bank — 324 multiple-choice, 160 true/false and 8 short-answer questions with trilingual explanations, hints and wrong-answer notes
+· PBT·CBT mock exams — 50 questions / 60 min and 25 questions / 30 min, timer, OMR grid, estimated score and auto-saved progress
+· Speaking practice — 70 frequent questions, question TTS, hide-text mode and sample / model answers
+· 🎲 Yutnori OX — race around the traditional 29-space Yut board while answering OX quizzes (solo or two players)
+· 🍳 Hangul Kitchen — pick from 45 ingredients and compose jamo to cook 16 classic dishes and 24 virtual weird ones, with a 40-dish collection book
+· ✍️ Korean handwriting tracing — trace the stroke order of 14 consonants and 10 vowels (24 letters) with your finger
 · Daily goal, study streak and a 0.75× slow pronunciation toggle
 · Hangul chart — 14 consonants and 10 vowels at a glance
-· Exam prep — D-Day countdown and an 8-item checklist
+· Exam prep — an 8-item checklist
 
 🔊 Words are read aloud using your device's built-in text-to-speech (TTS).
 
@@ -154,7 +168,7 @@ Independent study app. Not affiliated with, sponsored by, or endorsed by the Kor
 ຮຽນຄຳສັບເກົາຫຼີ 309 ຄຳ ສຳລັບ KIIP 3~4 ມີພາສາລາວ/ໄທ ບໍ່ມີໂຄສະນາ
 ```
 
-### 자세한 설명 — 1613/4000자
+### 자세한 설명 — 2195/4000자
 
 ```text
 🇰🇷 ຫ້ອງຮຽນພາສາເກົາຫຼີ·KIIP — ຮຽນຄຳສັບພາສາເກົາຫຼີ ສຳລັບ KIIP ຊັ້ນ 3~4 ຜ່ານພາສາລາວ ແລະ ພາສາໄທ
@@ -167,14 +181,22 @@ Independent study app. Not affiliated with, sponsored by, or endorsed by the Kor
 · ເວລາ ມື້ ແລະ ຕົວເລກ (28) · ທະນາຄານ ແລະ ຫ້ອງການລັດ (26) · ຄຳສັບສຳຄັນ KIIP ຊັ້ນ 3 (26) · ຄຳສັບສຳຄັນ KIIP ຊັ້ນ 4 (27)
 ແຕ່ລະຄຳມີ: ພາສາເກົາຫຼີ · ການອອກສຽງ · ພາສາລາວ · ພາສາໄທ · ປະໂຫຍກຕົວຢ່າງ 3 ພາສາ · ຮູບພາບ
 
+🗂️ ຂໍ້ສອບທັງໝົດ 562 ຂໍ້ (ຄຳຖາມບຸກຄົນ 324 · OX 160 · ຕອບສັ້ນ 8 · ຝຶກເວົ້າ 70)
+· ຊຸດຫຼັກ + ຊຸດຂະຫຍາຍ 1~3 (ຊຸດລະ 100 ຂໍ້) ພ້ອມຕົວກອງເລືອກຊຸດຂໍ້ສອບ
+· ຄຳອະທິບາຍ 3 ພາສາ, ຄຳແນະນຳ, ບັນທຶກຂໍ້ຜິດ ແລະ ການວິເຄາະຈຸດອ່ອນ 13 ດ້ານ
+
 🎮 ຮູບແບບການຮຽນ
 · ບັດຄຳສັບ — ພລິກບັດ, ຟັງສຽງ, ໝາຍ "ຈຳໄດ້" ຫຼື "ທົບທວນ"
-· ເກມຮູບພາບ — ເບິ່ງຮູບແລ້ວຄິດເຖິງຄວາມໝາຍ
+· ເກມຮູບພາບ — ເບິ່ງຮູບແລ້ວຄິດເຖິງຄວາມໝາຍ (591 ຂໍ້)
 · ເກມນ້ອຍ — ຈັບຄູ່ໄວ ແລະ ເກມຖືກ/ຜິດ 60 ວິນາທີ
-· ຂໍ້ສອບ KIIP — 124 ຂໍ້ + OX 100 ຂໍ້ ພ້ອມຄຳອະທິບາຍ 3 ພາສາ ແລະ ບັນທຶກຂໍ້ຜິດ
-· ສອບຈຳລອງ PBT·CBT 50/25 ຂໍ້ ແລະ ຝຶກເວົ້າ 30 ຄຳຖາມ
+· ຂໍ້ສອບ KIIP — ຄຳຖາມບຸກຄົນ 324 ຂໍ້ · OX 160 ຂໍ້ · ຕອບສັ້ນ 8 ຂໍ້ ພ້ອມຄຳອະທິບາຍ 3 ພາສາ ແລະ ບັນທຶກຂໍ້ຜິດ
+· ສອບຈຳລອງ PBT·CBT 50/25 ຂໍ້ ພ້ອມເວລາ, OMR, ຄະແນນຄາດຄະເນ ແລະ ບັນທຶກຄຳຕອບລະຫວ່າງສອບ
+· ຝຶກເວົ້າ 70 ຄຳຖາມ — ຟັງຄຳຖາມ, ຊ່ອນຂໍ້ຄວາມ, ຄຳຕອບຕົວຢ່າງ
+· 🎲 ເກມຍຸດ OX — ຍຸດພາສາເກົາຫຼີ 29 ຊ່ອງ ພ້ອມຄຳຖາມ OX (ຫຼິ້ນຄົນດຽວ ຫຼື 2 ຄົນ)
+· 🍳 ຫ້ອງທົດລອງອາຫານເກົາຫຼີ — ສ່ວນປະກອບ 45 ຊະນິດ, ປະກອບຕົວອັກສອນເພື່ອເຮັດອາຫານ 16 ແບບ ແລະ ອາຫານແປກ 24 ແບບ
+· ✍️ ຝຶກຂຽນ ຮັງກຶລ — ຝຶກຂຽນພະຍັນຊະນະ 14 ແລະ ສະຫຼະ 10 (24 ຕົວ) ຕາມລຳດັບຂີດ
 · ຕາຕະລາງ ຮັງກືນ — ພະຍັນຊະນະ 14 ແລະ ສະຫຼະ 10
-· ກຽມສອບ — ນັບຖອຍ D-Day ແລະ ລາຍການກວດສອບ 8 ຢ່າງ
+· ກຽມສອບ — ລາຍການກວດສອບ 8 ຢ່າງ
 
 🔊 ອ່ານອອກສຽງຄຳສັບດ້ວຍລະບົບ TTS ຂອງເຄື່ອງ.
 
@@ -210,7 +232,7 @@ Independent study app. Not affiliated with, sponsored by, or endorsed by the Kor
 เรียนคำศัพท์เกาหลี 309 คำ สำหรับ KIIP 3~4 มีภาษาลาว/ไทย ใช้ฟรี ไม่มีโฆษณา
 ```
 
-### 자세한 설명 — 1674/4000자
+### 자세한 설명 — 2233/4000자
 
 ```text
 🇰🇷 ห้องเรียนเกาหลี·KIIP — เรียนคำศัพท์เกาหลีสำหรับ KIIP ระดับ 3~4 พร้อมคำแปลภาษาลาวและไทย
@@ -223,14 +245,22 @@ Independent study app. Not affiliated with, sponsored by, or endorsed by the Kor
 · เวลา วันที่ และตัวเลข (28) · ธนาคารและหน่วยงานราชการ (26) · คำสำคัญ KIIP ระดับ 3 (26) · คำสำคัญ KIIP ระดับ 4 (27)
 ทุกคำมีภาษาเกาหลี คำอ่าน ภาษาลาว ภาษาไทย ประโยคตัวอย่าง 3 ภาษา และรูปภาพ
 
+🗂️ คลังข้อสอบรวม 562 ข้อ (ปรนัย 324 · OX 160 · ตอบสั้น 8 · พูด 70)
+· ชุดหลัก + ชุดเสริม 1~3 (ชุดละ 100 ข้อ) พร้อมตัวกรองชุดข้อสอบ
+· คำอธิบาย 3 ภาษา ตัวช่วย hints สมุดข้อผิด และวิเคราะห์จุดอ่อน 13 ด้าน
+
 🎮 โหมดการเรียน
 · บัตรคำ — พลิกการ์ด ฟังเสียง และทำเครื่องหมาย "จำได้" หรือ "ทบทวน"
-· เกมรูปภาพ — ดูภาพแล้วนึกถึงความหมาย
+· เกมรูปภาพ — ดูภาพแล้วนึกถึงความหมาย (591 ข้อ)
 · มินิเกม — จับคู่เร็ว และเกมถูก/ผิด 60 วินาที
-· คลังข้อสอบ KIIP — 124 ข้อปรนัย + OX 100 ข้อ พร้อมคำอธิบาย 3 ภาษาและสมุดข้อผิด
-· สอบจำลอง PBT·CBT 50/25 ข้อ และฝึกพูด 30 คำถาม
+· คลังข้อสอบ KIIP — ปรนัย 324 ข้อ · OX 160 ข้อ · ตอบสั้น 8 ข้อ พร้อมคำอธิบาย 3 ภาษาและสมุดข้อผิด
+· สอบจำลอง PBT·CBT 50/25 ข้อ พร้อมเวลา OMR คะแนนคาดการณ์ และบันทึกคำตอบระหว่างสอบ
+· ฝึกพูด 70 คำถาม — ฟังคำถาม ซ่อนข้อความ และคำตอบตัวอย่าง
+· 🎲 เกมยูท OX — โยนยูทบนกระดาน 29 ช่องพร้อมคำถาม OX (เล่นคนเดียวหรือ 2 คน)
+· 🍳 ห้องทดลองอาหารเกาหลี — เลือกวัตถุดิบ 45 ชนิด ประกอบพยัญชนะ/สระเพื่อทำอาหาร 16 เมนู และเมนูแปลก 24 เมนู
+· ✍️ ฝึกเขียนฮันกึล — เขียนตามลำดับขีดพยัญชนะ 14 ตัว และสระ 10 ตัว (24 ตัว)
 · ตารางฮันกึล — พยัญชนะ 14 ตัว และสระ 10 ตัว
-· เตรียมสอบ — นับถอยหลัง D-Day และเช็กลิสต์ 8 รายการ
+· เตรียมสอบ — เช็กลิสต์ 8 รายการ
 
 🔊 อ่านคำศัพท์ออกเสียงด้วยระบบสังเคราะห์เสียง (TTS) ของอุปกรณ์
 
