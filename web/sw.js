@@ -7,7 +7,7 @@
  *    CACHE_VERSION과 PRECACHE 목록을 갱신하세요 (수동 수정 시 버전만 올려도 됨)
  *  - Capacitor 네이티브 앱에서는 index.html이 등록을 건너뜀
  */
-var CACHE_VERSION = 'kiip-study-v8.2.0-preview-123fbc0d';
+var CACHE_VERSION = 'kiip-study-v8.2.0-preview-25b5a185';
 var PRECACHE = [
   './',
   './index.html',

@@ -11,7 +11,7 @@
 <meta name="format-detection" content="telephone=no">
 <title>한국어·KIIP 공부방</title>
 <!-- ── PWA / 모바일 웹앱 메타 (웹 베타 배포 추가분) ── -->
-<meta name="description" content="라오어·태국어·영어·일본어로 배우는 KIIP 한국어 — 309단어 · 562문항 · 초급 문법(0~1단계) 28포인트 · 그림 퀴즈 · 모의고사 · 윷놀이 OX · 한글 요리 연구소 · 한글 따라쓰기. 무료·광고 없음·오프라인 학습.">
+<meta name="description" content="라오어·태국어·영어·일본어로 배우는 KIIP 한국어 — 309단어 · 562문항 · 초급 문법(0~1단계) 28포인트 · AI 쌤 오답 진단 · 그림 퀴즈 · 모의고사 · 윷놀이 OX · 한글 요리 연구소 · 한글 따라쓰기. 무료·광고 없음·오프라인 학습.">
 <meta name="application-name" content="한국어·KIIP 공부방">
 <meta name="apple-mobile-web-app-title" content="한국어·KIIP 공부방">
 <link rel="manifest" href="manifest.json">
@@ -3284,6 +3284,109 @@ html[data-theme="dark"] .welcome-logo { background: linear-gradient(135deg, #1E3
   .gram-nav .btn { min-width: 0; font-size: 13px; padding: 9px 6px; }
   .gram-nav #gramPracticeOne { grid-column: 1 / -1; order: 3; }
 }
+
+/* ─────────────────────────────────────────────────────────────
+   v8.2c — 🧠 AI 쌤 오답 진단 & 약점 코치 (100% offline)
+   ───────────────────────────────────────────────────────────── */
+.ai-coach {
+  margin: 10px 0 2px;
+  padding: 12px 14px;
+  border-radius: 18px;
+  background: linear-gradient(160deg, #EEF3FF, #F3FBF7);
+  border: 1.5px solid #BFD0FA;
+  color: var(--ink, #202A35);
+  text-align: left;
+  font-size: 14px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+  word-break: keep-all;
+  min-width: 0;
+}
+.ai-coach[hidden] { display: none; }
+.ai-coach-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+.ai-coach-title { font-family: Jua, "Noto Sans Lao", "Noto Sans Thai", Pretendard, sans-serif; font-size: 16px; font-weight: 400; color: #2C44A8; }
+.ai-coach-replay {
+  appearance: none;
+  -webkit-appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  min-height: 44px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 2px solid #3E5CD6;
+  background: #FFFFFF;
+  color: #2C44A8;
+  font-size: 14px;
+  font-weight: 800;
+  font-family: inherit;
+  cursor: pointer;
+  box-shadow: 0 3px 0 #C7D3FA;
+  touch-action: manipulation;
+}
+.ai-coach-replay:active { transform: translateY(2px); box-shadow: 0 1px 0 #C7D3FA; }
+.ai-coach-ans { margin-top: 8px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 8px; }
+.ai-coach-lbl { font-size: 12px; font-weight: 800; color: var(--muted, #5E6B79); }
+.ai-coach-lbl-mine { margin-left: 8px; }
+.ai-coach-exp { font-size: 18px; font-weight: 900; color: #0F5D49; }
+.ai-coach-act { font-size: 16px; font-weight: 800; color: #C9452D; text-decoration: line-through; text-decoration-thickness: 1.5px; }
+.ai-coach-row { margin-top: 8px; }
+.ai-coach-pos { display: block; font-size: 12px; font-weight: 800; color: var(--muted, #5E6B79); margin-bottom: 4px; }
+.ai-coach-chips { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.ai-coach-chip { display: inline-flex; align-items: center; min-height: 32px; padding: 4px 10px; border-radius: 12px; font-size: 14px; font-weight: 800; white-space: nowrap; }
+.ai-coach-chip.exp { background: #DDF6EE; color: #0B6349; border: 1.5px solid #7FD3B6; }
+.ai-coach-chip.act { background: #FFE6DF; color: #8A2A18; border: 1.5px solid #F3A690; }
+.ai-coach-vs { font-weight: 900; color: var(--muted, #5E6B79); }
+.ai-coach-hint { margin-top: 10px; padding: 9px 11px; border-radius: 12px; background: rgba(255, 255, 255, 0.75); border: 1.5px dashed #BFD0FA; font-size: 13.5px; font-weight: 600; color: var(--ink, #202A35); line-height: 1.55; }
+.kd-coach { margin: 8px 0 2px; }
+.ai-weak-block { margin-top: 14px; padding-top: 12px; border-top: 1.5px dashed var(--line-strong, #E3D3BE); }
+.ai-weak-list { display: flex; flex-direction: column; gap: 6px; }
+.ai-weak-row { display: flex; align-items: center; gap: 8px; padding: 8px 10px; border-radius: 12px; background: var(--surface-soft, #FFF4E8); border: 1.5px solid var(--line, #F0E2D2); min-height: 40px; }
+.ai-weak-rank { flex: none; width: 22px; height: 22px; border-radius: 50%; background: var(--indigo, #4C6EF5); color: #FFFFFF; font-size: 12px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center; }
+.ai-weak-pat { flex: 1 1 auto; min-width: 0; font-size: 15px; font-weight: 800; color: var(--ink, #202A35); }
+.ai-weak-count { flex: none; font-size: 13px; font-weight: 800; color: var(--indigo-ink, #3349B5); background: var(--indigo-soft, #E7ECFF); padding: 4px 9px; border-radius: 999px; }
+.ai-weak-empty { font-size: 13px; font-weight: 600; color: var(--muted, #5E6B79); line-height: 1.5; padding: 6px 2px; }
+.ai-weak-pill {
+  appearance: none;
+  -webkit-appearance: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  width: 100%;
+  min-height: 46px;
+  margin: 0 0 12px;
+  padding: 9px 14px;
+  border-radius: 16px;
+  border: 2px solid var(--indigo, #4C6EF5);
+  background: var(--indigo-soft, #E7ECFF);
+  color: var(--indigo-ink, #3349B5);
+  font-size: 14px;
+  font-weight: 800;
+  font-family: inherit;
+  text-align: center;
+  cursor: pointer;
+  box-shadow: 0 3px 0 #C7D3FA;
+  touch-action: manipulation;
+  overflow-wrap: anywhere;
+}
+.ai-weak-pill[hidden] { display: none; }
+.ai-weak-pill:active { transform: translateY(2px); box-shadow: 0 1px 0 #C7D3FA; }
+html[data-theme="dark"] .ai-coach { background: linear-gradient(160deg, #1E2740, #1A2E2A); border-color: #3D4A66; color: #E6ECF5; }
+html[data-theme="dark"] .ai-coach-title { color: #A9BAFF; }
+html[data-theme="dark"] .ai-coach-replay { background: #141A26; color: #C9D4FF; border-color: #7D92F0; box-shadow: 0 3px 0 #0F131C; }
+html[data-theme="dark"] .ai-coach-chip.exp { background: #1E3A32; color: #9FE3C8; border-color: #3C7C68; }
+html[data-theme="dark"] .ai-coach-chip.act { background: #3A221C; color: #FFB8A8; border-color: #8C4A3A; }
+html[data-theme="dark"] .ai-coach-hint { background: rgba(16, 22, 34, 0.7); border-color: #3D4A66; color: #E6ECF5; }
+html[data-theme="dark"] .ai-weak-row { background: #1C2230; border-color: #3D4A66; }
+html[data-theme="dark"] .ai-weak-pat { color: #E6ECF5; }
+html[data-theme="dark"] .ai-weak-count { background: #2E3A5C; color: #C9D4FF; }
+html[data-theme="dark"] .ai-weak-pill { background: #2E3A5C; border-color: #7D92F0; color: #C9D4FF; box-shadow: 0 3px 0 #0F131C; }
+@media (max-width: 360px) {
+  .ai-coach { padding: 10px 11px; }
+  .ai-coach-replay { padding: 8px 11px; font-size: 13px; }
+}
 </style>
 </head>
 <body>
@@ -3374,6 +3477,8 @@ html[data-theme="dark"] .welcome-logo { background: linear-gradient(135deg, #1E3
       </button>
       <p class="points-note" data-i18n="pointsExpansionNote">포인트로 확장팩 열기 · 곧 오픈</p>
     </div>
+
+    <button class="ai-weak-pill" id="aiWeakPill" type="button" hidden></button>
 
     <button class="grammar-entry" id="grammarOpenHome" type="button" aria-label="🌱 KIIP 0~1단계 초급 문법">
       <span class="grammar-entry-ico" aria-hidden="true">🌱</span>
@@ -3467,6 +3572,7 @@ html[data-theme="dark"] .welcome-logo { background: linear-gradient(135deg, #1E3
         </div>
         <div class="rz-grid" id="rzOptions"></div>
         <div class="rz-feedback" id="rzFeedback" hidden></div>
+        <div class="ai-coach" id="rzCoach" hidden></div>
         <button class="btn btn-gold btn-big rz-next-btn" id="rzNextBtn" type="button" hidden data-i18n="rzNextBtn">다음 그림</button>
         <div class="progress-line"><div class="progress-fill mint" id="rzFill"></div></div>
         <div class="progress-text">
@@ -3661,6 +3767,7 @@ html[data-theme="dark"] .welcome-logo { background: linear-gradient(135deg, #1E3
           </div>
           <div class="opt-list" id="quizOpts"></div>
           <div class="quiz-feedback feedback-slide" id="quizFeedback" hidden></div>
+          <div class="ai-coach" id="quizCoach" hidden></div>
           <div class="row-actions quiz-actions">
             <button class="btn btn-ghost btn-small" id="retryWrong" type="button" data-i18n="quizRetryWrong">오답만 다시</button>
             <button class="btn btn-stamp btn-big" id="nextQuiz" type="button">다음 문제</button>
@@ -3813,6 +3920,7 @@ html[data-theme="dark"] .welcome-logo { background: linear-gradient(135deg, #1E3
         <button id="wrongReviewSave" class="btn btn-gold" type="button" data-i18n="btnConfirm">확인</button>
       </div>
       <div class="quiz-feedback feedback-slide" id="wrongReviewFb" hidden></div>
+      <div class="ai-coach" id="wrongReviewCoach" hidden></div>
       <div class="row-actions">
         <button class="btn btn-stamp btn-big" id="wrongReviewNext" type="button" disabled>다음 문제</button>
       </div>
@@ -3821,6 +3929,10 @@ html[data-theme="dark"] .welcome-logo { background: linear-gradient(135deg, #1E3
     <div class="card-shell" id="weakCard">
       <h3 class="sub-title" data-i18n="weakTitle">영역별 정답률</h3>
       <div class="weak-bars" id="weakBars"></div>
+      <div class="ai-weak-block" id="weakCoachBlock">
+        <h3 class="sub-title" id="weakCoachTitle">🧠 AI 쌤 약점 진단</h3>
+        <div class="ai-weak-list" id="weakCoachList"></div>
+      </div>
     </div>
 
     <div class="card-shell" id="wrongListCard">
@@ -3887,6 +3999,7 @@ html[data-theme="dark"] .welcome-logo { background: linear-gradient(135deg, #1E3
           </div>
           <div class="opt-list" id="gramQuizOpts"></div>
           <div class="quiz-feedback feedback-slide" id="gramQuizFeedback" hidden></div>
+          <div class="ai-coach" id="gramQuizCoach" hidden></div>
           <div class="row-actions quiz-actions">
             <button class="btn btn-ghost btn-small" id="gramQuizBackCards" type="button">📖 문법 카드로</button>
             <button class="btn btn-stamp btn-big" id="gramQuizNext" type="button">다음 문제</button>
@@ -4207,6 +4320,7 @@ html[data-theme="dark"] .welcome-logo { background: linear-gradient(135deg, #1E3
             <div class="kd-jamo-keys" id="kdJamoKeys"></div>
           </div>
           <button class="kd-jamo-match" id="kdJamoMatch" type="button" hidden></button>
+          <div class="ai-coach kd-coach" id="kdCoach" hidden></div>
           <button class="btn btn-stamp kd-jamo-dishbtn" id="kdJamoDishBtn" type="button" data-i18n="kdJamoDishBtn" hidden>🍳 이 요리 만들기!</button>
           <div class="kd-jamo-similar" id="kdJamoSimilar" hidden>
             <span class="kd-jamo-similar-label" data-i18n="kdJamoSimilar">비슷한 재료</span>
@@ -4757,11 +4871,11 @@ html[data-theme="dark"] .welcome-logo { background: linear-gradient(135deg, #1E3
       }
     } catch (e) {}
   }
-  function ttsNativeFallback(s, code, silent) {
+  function ttsNativeFallback(s, code, silent, rateOpt) {
     ttsNativeBypass = true;
-    try { speakText(s, code, silent); } finally { ttsNativeBypass = false; }
+    try { speakText(s, code, silent, rateOpt); } finally { ttsNativeBypass = false; }
   }
-  function ttsNativeFail(s, code, silent, seq, err, sync) {
+  function ttsNativeFail(s, code, silent, seq, err, sync, rateOpt) {
     var msg = '';
     try { msg = String((err && (err.message || err.errorMessage)) || err || ''); } catch (e) { msg = ''; }
     /* 앱 시작 직후 TTS 엔진 초기화 전이면 300ms 뒤 한 번만 재시도 */
@@ -4771,8 +4885,8 @@ html[data-theme="dark"] .welcome-logo { background: linear-gradient(135deg, #1E3
       ttsNativeRetryTimer = setTimeout(function () {
         ttsNativeRetryTimer = null;
         if (seq !== ttsNativeSeq) return;
-        if (ttsNativeCall(s, code, silent, seq)) return;
-        ttsNativeFallback(s, code, silent);
+        if (ttsNativeCall(s, code, silent, seq, rateOpt)) return;
+        ttsNativeFallback(s, code, silent, rateOpt);
       }, 300);
       return;
     }
@@ -4781,11 +4895,11 @@ html[data-theme="dark"] .welcome-logo { background: linear-gradient(135deg, #1E3
     ttsNativeDiag(0, 'fail');
     ttsNativeFallback(s, code, silent);
   }
-  function ttsNativeCall(s, code, silent, seq) {
+  function ttsNativeCall(s, code, silent, seq, rateOpt) {
     var b = ttsNativeBridge();
     if (!b) return false;
     ttsNativeStop(b);
-    var rate = (typeof ttsRate === 'number' && ttsRate > 0) ? ttsRate : (ttsSlow ? 0.75 : 1.0);
+    var rate = (rateOpt > 0) ? rateOpt : ((typeof ttsRate === 'number' && ttsRate > 0) ? ttsRate : (ttsSlow ? 0.75 : 1.0));
     ttsNativeDiag(1, 'rate=' + rate + ',lang=' + code);
     try {
       var ret;
@@ -4800,23 +4914,23 @@ html[data-theme="dark"] .welcome-logo { background: linear-gradient(135deg, #1E3
       if (ret && typeof ret.then === 'function') {
         ret.then(function () {}, function (err) {
           if (seq !== ttsNativeSeq) return;
-          ttsNativeFail(s, code, silent, seq, err, false);
+          ttsNativeFail(s, code, silent, seq, err, false, rateOpt);
         });
       }
       return true;
     } catch (e) {
-      ttsNativeFail(s, code, silent, seq, e, true);
+      ttsNativeFail(s, code, silent, seq, e, true, rateOpt);
       return true;
     }
   }
-  function ttsNativeTry(s, code, silent) {
+  function ttsNativeTry(s, code, silent, rateOpt) {
     if (ttsNativeBypass) return false;
     var b = ttsNativeBridge();
     if (!b) return false;
     var seq = ++ttsNativeSeq;
     if (ttsNativeRetryTimer) { clearTimeout(ttsNativeRetryTimer); ttsNativeRetryTimer = null; }
     ttsNativeRetries = 0;
-    return ttsNativeCall(s, code, silent, seq);
+    return ttsNativeCall(s, code, silent, seq, rateOpt);
   }
   function ttsVoicePickFor(voices, code) {
     if (!voices || !voices.length) return null;
@@ -4833,11 +4947,11 @@ html[data-theme="dark"] .welcome-logo { background: linear-gradient(135deg, #1E3
     }
     return null;
   }
-  function ttsSay(text, code, voice, missingShown) {
+  function ttsSay(text, code, voice, missingShown, rateOpt) {
     var synth = window.speechSynthesis;
     var u = new window.SpeechSynthesisUtterance(String(text || ''));
     u.lang = code || 'ko-KR';
-    u.rate = (typeof ttsRate === 'number' && ttsRate > 0) ? ttsRate : (ttsSlow ? 0.75 : 1.0);
+    u.rate = (rateOpt > 0) ? rateOpt : ((typeof ttsRate === 'number' && ttsRate > 0) ? ttsRate : (ttsSlow ? 0.75 : 1.0));
     var v = (voice !== undefined) ? voice : ttsVoicePickFor(ttsVoices.length ? ttsVoices : ttsVoicesLoad(synth), u.lang);
     if (v) u.voice = v;
     var started = false;
@@ -4861,11 +4975,11 @@ html[data-theme="dark"] .welcome-logo { background: linear-gradient(135deg, #1E3
     }
     synth.speak(u);
   }
-  function speakText(text, code, silent) {
+  function speakText(text, code, silent, rateOpt) {
     var s = String(text || '');
     if (!s) return;
     var bc = ttsNormCode(code || 'ko-KR');
-    if (ttsNativeTry(s, bc, silent)) return;
+    if (ttsNativeTry(s, bc, silent, rateOpt)) return;
     var synth = window.speechSynthesis;
     if (!synth || typeof synth.speak !== 'function' || typeof window.SpeechSynthesisUtterance === 'undefined') {
       ttsDiag(false, null);
@@ -4893,17 +5007,17 @@ html[data-theme="dark"] .welcome-logo { background: linear-gradient(135deg, #1E3
       ttsSayTimer = setTimeout(function () {
         ttsSayTimer = null;
         if (window.speechSynthesis && typeof window.speechSynthesis.speak === 'function') {
-          try { ttsSay(s, bc, voice, missingShown); } catch (e2) { if (!silent && !missingShown) ttsToastUnsupported(); }
+          try { ttsSay(s, bc, voice, missingShown, rateOpt); } catch (e2) { if (!silent && !missingShown) ttsToastUnsupported(); }
         }
       }, 60);
     } else {
-      try { ttsSay(s, bc, voice, missingShown); } catch (e) { if (!silent && !missingShown) ttsToastUnsupported(); }
+      try { ttsSay(s, bc, voice, missingShown, rateOpt); } catch (e) { if (!silent && !missingShown) ttsToastUnsupported(); }
     }
   }
   function speakLang(text, langKey, silent) {
     speakText(text, LANG_BCP47[langKey] || 'ko-KR', silent);
   }
-  function speakKo(text, silent) { speakText(text, 'ko-KR', silent); }
+  function speakKo(text, silent, rateOpt) { speakText(text, 'ko-KR', silent, rateOpt); }
   function updateTtsButton() {
     var btn = $('ttsRateBtn');
     if (!btn) return;
@@ -5042,6 +5156,7 @@ html[data-theme="dark"] .welcome-logo { background: linear-gradient(135deg, #1E3
     var sub = $('continueSub');
     if (sub) sub.textContent = t('homeResumeHintFmt', { name: tabLabel(lastStudyTab) });
     updateTtsButton();
+    aiCoachUpdateHome();
   }
   function setGoal(n) {
     n = Number(n);
@@ -5426,13 +5541,14 @@ html[data-theme="dark"] .welcome-logo { background: linear-gradient(135deg, #1E3
     }
     var card = rzState.pool[rzState.pos];
     rzState.q = { card: card, prompt: rzState.stage === 'easy' ? card.ko : card.ex };
-    var opts = [{ emoji: card.emoji, img: card.img || null, correct: true }];
+    var opts = [{ emoji: card.emoji, img: card.img || null, correct: true, card: card }];
     var ds = rzDistractors(card);
-    for (var i = 0; i < ds.length; i++) opts.push({ emoji: ds[i].emoji, img: ds[i].img || null, correct: false });
+    for (var i = 0; i < ds.length; i++) opts.push({ emoji: ds[i].emoji, img: ds[i].img || null, correct: false, card: ds[i] });
     shuffle(opts);
     rzState.options = opts;
     rzState.answered = false;
     rzState.picked = -1;
+    aiCoachClear('rz');
     renderPicture();
     if (activeTab === 'picture' && activePicSub === 'quiz') speakKo(rzState.q.prompt, true);
   }
@@ -5479,6 +5595,7 @@ html[data-theme="dark"] .welcome-logo { background: linear-gradient(135deg, #1E3
         }
       }
     }
+    if (rzState.answered && !ok0) aiCoachPaint('rz'); else aiCoachClear('rz');
     var grid = $('rzOptions');
     if (!grid) return;
     grid.innerHTML = '';
@@ -5549,6 +5666,8 @@ html[data-theme="dark"] .welcome-logo { background: linear-gradient(135deg, #1E3
       rzState.combo = 0;
       store.set(rWrongKey(card.id), '1');
       recordArea(area, false);
+      var aiPickedCard = rzState.options[i] ? rzState.options[i].card : null;
+      aiCoachRecordOnly('rz', card.ko, aiPickedCard ? aiPickedCard.ko : '', 'choice');
     }
     renderPicture();
     clearTimeout(rzState.autoTimer);
@@ -5858,6 +5977,7 @@ html[data-theme="dark"] .welcome-logo { background: linear-gradient(135deg, #1E3
       fb.hidden = true; fb.textContent = ''; fb.className = 'quiz-feedback feedback-slide';
     }
 
+    if (quizState.answered && quizState.picked !== q.ans) aiCoachPaint('quiz'); else aiCoachClear('quiz');
     var last = quizState.pos >= quizState.pool.length - 1;
     setText('nextQuiz', last ? t('quizDoneTitle') : t('quizNext'));
     $('nextQuiz').disabled = !quizState.answered;
@@ -5882,6 +6002,7 @@ html[data-theme="dark"] .welcome-logo { background: linear-gradient(135deg, #1E3
       quizState.wrong++;
       store.set(qWrongKey(q.id), '1');
       recordArea(q.area, false);
+      aiCoachRecordOnly('quiz', q.opts[q.ans], q.opts[i], 'choice');
     }
     renderQuizModes();
     renderQuiz();
@@ -7217,6 +7338,7 @@ html[data-theme="dark"] .welcome-logo { background: linear-gradient(135deg, #1E3
     var items = getWrongItems();
     renderWrongSummary(items);
     renderWeakBarsInto($('weakBars'), readAreaStats());
+    aiCoachRenderWeak();
     var list = $('wrongList');
     if (!list) return;
     list.innerHTML = '';
@@ -7337,6 +7459,7 @@ html[data-theme="dark"] .welcome-logo { background: linear-gradient(135deg, #1E3
       optsNode.hidden = true;
       saWrap.hidden = true;
       fb.hidden = true;
+      aiCoachClear('wrongReview');
       if (nextBtn) { nextBtn.disabled = false; nextBtn.textContent = t('wrongBack'); }
       return;
     }
@@ -7403,12 +7526,14 @@ html[data-theme="dark"] .welcome-logo { background: linear-gradient(135deg, #1E3
       fb.hidden = false;
       fb.className = 'quiz-feedback feedback-slide ' + (ok ? 'ok' : 'wrong');
       fb.textContent = (ok ? t('wrongCleared') : t('wrongStill')) + '\n' + expLines(cur.expKo, cur.expLo, cur.expTh);
+      if (!ok && cur.type !== 'ox') aiCoachPaint('wrongReview'); else aiCoachClear('wrongReview');
       if (nextBtn) {
         nextBtn.disabled = false;
         nextBtn.textContent = wrongReview.pos >= len - 1 ? t('quizDoneTitle') : t('quizNext');
       }
     } else {
       fb.hidden = true; fb.textContent = ''; fb.className = 'quiz-feedback feedback-slide';
+      aiCoachClear('wrongReview');
       if (nextBtn) { nextBtn.disabled = true; nextBtn.textContent = t('quizNext'); }
     }
   }
@@ -7427,6 +7552,8 @@ html[data-theme="dark"] .welcome-logo { background: linear-gradient(135deg, #1E3
     } else {
       wrongReview.wrong++;
       recordArea(cur.area, false);
+      if (cur.type === 'sa') aiCoachRecordOnly('wrongReview', (cur.answers && cur.answers[0]) || '', String(picked === undefined || picked === null ? '' : picked), 'typed');
+      else if (cur.type !== 'ox') aiCoachRecordOnly('wrongReview', cur.opts[cur.ans] || '', cur.opts[picked] || '', 'choice');
     }
     renderWrongSummary();
     renderWrongReview();
@@ -8561,6 +8688,7 @@ html[data-theme="dark"] .welcome-logo { background: linear-gradient(135deg, #1E3
     kitchenState.shift = false;                 /* 쌍자음은 다음 자음 한 타에만 */
     kitchenState.jamo.push(out);
     kitchenState.jamoNoMatch = false;
+    aiCoachClear('kd');
     kApplyShiftUI();
     kRenderJamo();
   }
@@ -8568,6 +8696,7 @@ html[data-theme="dark"] .welcome-logo { background: linear-gradient(135deg, #1E3
     if (kitchenState.jamo.length) kitchenState.jamo.pop();  /* 자모 1타 단위 지우기 */
     kitchenState.shift = false;
     kitchenState.jamoNoMatch = false;
+    aiCoachClear('kd');
     kApplyShiftUI();
     kRenderJamo();
   }
@@ -8575,6 +8704,7 @@ html[data-theme="dark"] .welcome-logo { background: linear-gradient(135deg, #1E3
     kitchenState.jamo = [];
     kitchenState.shift = false;
     kitchenState.jamoNoMatch = false;
+    aiCoachClear('kd');
     kApplyShiftUI();
     kRenderJamo();
   }
@@ -8704,6 +8834,7 @@ html[data-theme="dark"] .welcome-logo { background: linear-gradient(135deg, #1E3
     kitchenState.jamo = [];
     kitchenState.shift = false;
     kitchenState.jamoNoMatch = false;
+    aiCoachClear('kd');
     kApplyShiftUI();
     kRenderSlots();
     kRenderGrid();
@@ -8715,12 +8846,13 @@ html[data-theme="dark"] .welcome-logo { background: linear-gradient(135deg, #1E3
     if (!kitchenState.jamo.length) return;
     var text = kJamoText();
     var dish = kJamoDishMatch(text);
-    if (dish) { kMakeJamoDish(); return; }
+    if (dish) { aiCoachClear('kd'); kMakeJamoDish(); return; }
     var ing = KJ_ING_BY_KO[text];
     if (ing) { kAddJamoIng(ing.id); return; }
     kitchenState.jamoNoMatch = true;
     toast(t('kdJamoNoWord'));
     kRenderJamo();
+    aiCoachKitchenWrong(text);
   }
   function kJamoMatchTap() {
     if (kitchenState.jamoDishId) { kMakeJamoDish(); return; }
@@ -9486,6 +9618,7 @@ html[data-theme="dark"] .welcome-logo { background: linear-gradient(135deg, #1E3
       var total = gramState.pool.length || 1;
       var pct = Math.round(gramState.correct / total * 100);
       setText('gramQuizResultScore', t('quizDoneFmt', { a: gramState.correct, n: total, p: pct }));
+      aiCoachClear('gram');
       return;
     }
     if (res) res.hidden = true;
@@ -9532,6 +9665,7 @@ html[data-theme="dark"] .welcome-logo { background: linear-gradient(135deg, #1E3
         fb.hidden = true; fb.textContent = ''; fb.className = 'quiz-feedback feedback-slide';
       }
     }
+    if (gramState.answered && gramState.picked !== q.ans) aiCoachPaint('gram'); else aiCoachClear('gram');
     var last = gramState.pos >= pool.length - 1;
     setText('gramQuizNext', last ? t('quizDoneTitle') : t('quizNext'));
     var nx = $('gramQuizNext'); if (nx) nx.disabled = !gramState.answered;
@@ -9544,7 +9678,7 @@ html[data-theme="dark"] .welcome-logo { background: linear-gradient(135deg, #1E3
     gramState.answered = true;
     gramState.picked = i;
     if (i === q.ans) { gramState.correct++; bumpToday(); recordArea('grammar', true); }
-    else { gramState.wrong++; recordArea('grammar', false); }
+    else { gramState.wrong++; recordArea('grammar', false); aiCoachRecordOnly('gram', q.opts[q.ans], q.opts[i], 'choice'); }
     gramRenderQuiz();
   }
   function gramNextQuiz() {
@@ -9630,6 +9764,426 @@ html[data-theme="dark"] .welcome-logo { background: linear-gradient(135deg, #1E3
     var rr = $('gramQuizResultRestart'); if (rr) rr.addEventListener('click', function () { gramStartQuiz(gramPoolForLevel(), 0, gramState.source); });
     gramRenderChips();
     gramRenderCard();
+  }
+
+  /* ══════════════════════════════════════════════════════════════
+     v8.2c — 🧠 AI 쌤 오답 진단 & 약점 코치 (100% 오프라인 로컬 JS)
+     · diagnoseKoreanAnswer(expected, actual): 초성/중성/종성 정밀 비교
+     · 5개 언어(ko/lo/th/en/ja) 인라인 코칭 카드 + 🔊 다시 듣기(0.75x/0.5x)
+     · localStorage 약점 패턴(aiw_*) → 오답·통계 TOP 3 + 홈 약점 칩
+     ══════════════════════════════════════════════════════════════ */
+  var AI_STR = {"aiTitle": {"ko": "🧠 AI 쌤 팁", "lo": "🧠 ຄຳແນະນຳຈາກ AI ຄູ", "th": "🧠 คำแนะนำจาก AI ครู", "en": "🧠 AI Teacher Tip", "ja": "🧠 AI先生のヒント"}, "aiReplay": {"ko": "🔊 다시 듣기", "lo": "🔊 ຟັງຄືນ", "th": "🔊 ฟังอีกครั้ง", "en": "🔊 Listen again", "ja": "🔊 もう一度聞く"}, "aiAnswer": {"ko": "정답", "lo": "ຄຳຕອບ", "th": "คำตอบ", "en": "Answer", "ja": "正解"}, "aiMine": {"ko": "내 입력", "lo": "ທີ່ຂ້ອຍພິມ", "th": "ที่ฉันพิมพ์", "en": "You typed", "ja": "私の入力"}, "aiPicked": {"ko": "내 선택", "lo": "ທີ່ຂ້ອຍເລືອກ", "th": "ที่ฉันเลือก", "en": "You chose", "ja": "私の選択"}, "aiPosNth": {"ko": "{n}번째 글자", "lo": "ຕົວທີ {n}", "th": "ตัวที่ {n}", "en": "syllable {n}", "ja": "{n}字目"}, "aiPartCho": {"ko": "초성", "lo": "ຕົ້ນ", "th": "พยัญชนะต้น", "en": "initial", "ja": "初声"}, "aiPartJung": {"ko": "중성", "lo": "ກາງ", "th": "สระ", "en": "vowel", "ja": "中声"}, "aiPartJong": {"ko": "받침", "lo": "ຕົວສະກົດ", "th": "ตัวสะกด", "en": "final", "ja": "パッチム"}, "aiNone": {"ko": "없음", "lo": "ບໍ່ມີ", "th": "ไม่มี", "en": "none", "ja": "なし"}, "aiChipExp": {"ko": "정답: {v}", "lo": "ຄຳຕອບ: {v}", "th": "คำตอบ: {v}", "en": "Answer: {v}", "ja": "正解: {v}"}, "aiChipAct": {"ko": "내 입력: {v}", "lo": "ທີ່ພິມ: {v}", "th": "ที่พิมพ์: {v}", "en": "You: {v}", "ja": "入力: {v}"}, "aiChipPick": {"ko": "내 선택: {v}", "lo": "ທີ່ເລືອກ: {v}", "th": "ที่เลือก: {v}", "en": "You: {v}", "ja": "選択: {v}"}, "weakTitle": {"ko": "🧠 AI 쌤 약점 진단", "lo": "🧠 ຈຸດອ່ອນຈາກ AI ຄູ", "th": "🧠 จุดอ่อนจาก AI ครู", "en": "🧠 AI Teacher Weak Spots", "ja": "🧠 AI先生 弱点診断"}, "weakEmpty": {"ko": "아직 자모 약점 기록이 없어요. 틀린 문제가 생기면 여기에 모여요.", "lo": "ຍັງບໍ່ມີບັນທຶກຈຸດອ່ອນ. ຖ້າຕອບຜິດ ຈະມາສະສົມຢູ່ນີ້.", "th": "ยังไม่มีบันทึกจุดอ่อน ถ้าตอบผิดจะเก็บไว้ที่นี่", "en": "No weak-spot records yet. Wrong answers will gather here.", "ja": "まだ弱点の記録がありません。間違えるとここに集まります。"}, "weakCountFmt": {"ko": "{p} · {n}회", "lo": "{p} · {n} ຄັ້ງ", "th": "{p} · {n} ครั้ง", "en": "{p} · {n}×", "ja": "{p} · {n}回"}, "weakTimesFmt": {"ko": "{n}회", "lo": "{n} ຄັ້ງ", "th": "{n} ครั้ง", "en": "{n}×", "ja": "{n}回"}, "weakPillFmt": {"ko": "🧠 오늘의 약점 복습 · {p} {n}회", "lo": "🧠 ທົບທວນຈຸດອ່ອນມື້ນີ້ · {p} {n} ຄັ້ງ", "th": "🧠 ทบทวนจุดอ่อนวันนี้ · {p} {n} ครั้ง", "en": "🧠 Today's weak spot review · {p} ×{n}", "ja": "🧠 今日の弱点復習 · {p} {n}回"}, "patBm": {"ko": "받침 {j} 빠짐", "lo": "ຂາດຕົວສະກົດ {j}", "th": "ขาดตัวสะกด {j}", "en": "missing final {j}", "ja": "パッチム{j}抜け"}, "patBe": {"ko": "받침 {j} 추가", "lo": "ເພີ່ມຕົວສະກົດ {j}", "th": "เพิ่มตัวสะกด {j}", "en": "extra final {j}", "ja": "パッチム{j}追加"}, "patBc": {"ko": "받침 {a} ↔ {b}", "lo": "ຕົວສະກົດ {a} ↔ {b}", "th": "ตัวสะกด {a} ↔ {b}", "en": "final {a} ↔ {b}", "ja": "パッチム{a} ↔ {b}"}, "patLenShort": {"ko": "글자 수 부족", "lo": "ຕົວອັກສອນຂາດ", "th": "ตัวอักษรขาด", "en": "too short", "ja": "字数不足"}, "patLenLong": {"ko": "글자 수 초과", "lo": "ຕົວອັກສອນເກີນ", "th": "ตัวอักษรเกิน", "en": "too long", "ja": "字数超過"}, "hintVowelGen": {"ko": "모음 소리를 다시 들으며 입 모양을 따라 해 보세요.", "lo": "ຟັງສຽງສະຫຼະຄືນ ແລ້ວລອງເຮັດຮູບປາກນຳ.", "th": "ฟังเสียงสระอีกครั้ง แล้วลองทำรูปปากตาม", "en": "Listen to the vowel again and copy the mouth shape.", "ja": "母音をもう一度聞いて、口の形をまねしましょう。"}, "hintV_ㅏ|ㅓ": {"ko": "ㅏ는 입을 크게 벌려 \"아\", ㅓ는 목 안쪽으로 \"어\"예요.", "lo": "ㅏ ແມ່ນອ້າປາກກວ້າງ \"ອາ\", ㅓ ແມ່ນສຽງໃນຄໍ \"ເອີ\".", "th": "ㅏ อ้าปากกว้าง \"อา\", ㅓ ออกเสียงลึก \"ออ\"", "en": "ㅏ is \"a\" with the mouth wide open; ㅓ is \"eo\" from deeper in the throat.", "ja": "ㅏは口を大きく開けて「ア」、ㅓは喉の奥で「オ」です。"}, "hintV_ㅗ|ㅜ": {"ko": "ㅗ는 점이 위(오), ㅜ는 점이 아래(우)예요. 모양을 떠올려요.", "lo": "ㅗ ຈຸດຢູ່ເທິງ (ໂອ), ㅜ ຈຸດຢູ່ລຸ່ມ (ອູ).", "th": "ㅗ จุดอยู่ข้างบน (โอ), ㅜ จุดอยู่ข้างล่าง (อู)", "en": "ㅗ has the dot on top (o); ㅜ has the dot below (u).", "ja": "ㅗは点が上（オ）、ㅜは点が下（ウ）です。"}, "hintV_ㅐ|ㅔ": {"ko": "ㅐ=ㅏ+ㅣ, ㅔ=ㅓ+ㅣ예요. 소리가 비슷하니 글자 모양을 확인해요.", "lo": "ㅐ=ㅏ+ㅣ, ㅔ=ㅓ+ㅣ. ສຽງຄ້າຍກັນ ກວດຮູບຕົວອັກສອນ.", "th": "ㅐ=ㅏ+ㅣ, ㅔ=ㅓ+ㅣ เสียงคล้ายกัน ดูรูปตัวอักษร", "en": "ㅐ = ㅏ+ㅣ and ㅔ = ㅓ+ㅣ. They sound alike — check the shape.", "ja": "ㅐ=ㅏ+ㅣ、ㅔ=ㅓ+ㅣ。音が似ているので形を確認しましょう。"}, "hintV_ㅡ|ㅣ": {"ko": "ㅣ는 세로줄(이), ㅡ는 가로줄(으)예요.", "lo": "ㅣ ເສັ້ນຕັ້ງ (ອີ), ㅡ ເສັ້ນນອນ (ອື).", "th": "ㅣ เส้นตั้ง (อี), ㅡ เส้นนอน (อือ)", "en": "ㅣ is a vertical line (i); ㅡ is a horizontal line (eu).", "ja": "ㅣは縦線（イ）、ㅡは横線（ウ）です。"}, "hintV_ㅓ|ㅗ": {"ko": "ㅓ는 왼쪽으로 열린 모양(어), ㅗ는 위로 솟은 모양(오)이에요.", "lo": "ㅓ ເປີດທາງຊ້າຍ (ເອີ), ㅗ ຊີ້ຂຶ້ນເທິງ (ໂອ).", "th": "ㅓ เปิดทางซ้าย (ออ), ㅗ ชี้ขึ้นบน (โอ)", "en": "ㅓ opens to the left (eo); ㅗ points up (o).", "ja": "ㅓは左に開く形（オ）、ㅗは上向き（オ）です。"}, "hintV_ㅑ|ㅕ": {"ko": "ㅑ=ㅣ+ㅏ(야), ㅕ=ㅣ+ㅓ(여)예요.", "lo": "ㅑ=ㅣ+ㅏ (ຢາ), ㅕ=ㅣ+ㅓ (ຢອ).", "th": "ㅑ=ㅣ+ㅏ (ยา), ㅕ=ㅣ+ㅓ (ยอ)", "en": "ㅑ = ㅣ+ㅏ (ya); ㅕ = ㅣ+ㅓ (yeo).", "ja": "ㅑ=ㅣ+ㅏ（ヤ）、ㅕ=ㅣ+ㅓ（ヨ）です。"}, "hintV_ㅛ|ㅠ": {"ko": "ㅛ는 위로 두 갈래(요), ㅠ는 아래로 두 갈래(유)예요.", "lo": "ㅛ ສອງແຫຼກຂຶ້ນເທິງ (ໂຢ), ㅠ ສອງແຫຼກລົງລຸ່ມ (ຢູ).", "th": "ㅛ สองแฉกชี้ขึ้น (โย), ㅠ สองแฉกชี้ลง (ยู)", "en": "ㅛ has two strokes up (yo); ㅠ has two strokes down (yu).", "ja": "ㅛは上向き2本（ヨ）、ㅠは下向き2本（ユ）です。"}, "hintChoGen": {"ko": "첫소리(초성)를 다시 들어 보세요. 정답은 \"{exp}\", 내 답은 \"{act}\"예요.", "lo": "ຟັງສຽງຕົ້ນຄືນ. ຄຳຕອບ \"{exp}\", ຂອງຂ້ອຍ \"{act}\".", "th": "ฟังเสียงพยัญชนะต้นอีกครั้ง คำตอบ \"{exp}\" ของฉัน \"{act}\"", "en": "Listen to the first sound again. Answer \"{exp}\", yours \"{act}\".", "ja": "初声をもう一度聞きましょう。正解「{exp}」、入力「{act}」。"}, "hintCho_g": {"ko": "ㄱ은 보통(가), ㅋ은 바람을 세게(카), ㄲ은 힘을 꽉(까)이에요.", "lo": "ㄱ ສຽງທຳມະດາ (ກາ), ㅋ ສຽງມີລົມແຮງ (ຄາ), ㄲ ສຽງແໜ້ນ (ກ້າ).", "th": "ㄱ เสียงปกติ (กา), ㅋ พ่นลมแรง (คา), ㄲ เสียงแน่น (กา)", "en": "ㄱ is plain (ga), ㅋ is aspirated (ka), ㄲ is tense (kka).", "ja": "ㄱは普通（ガ）、ㅋは息を強く（カ）、ㄲは力を入れて（ッカ）です。"}, "hintCho_d": {"ko": "ㄷ은 보통(다), ㅌ은 바람을 세게(타), ㄸ은 힘을 꽉(따)이에요.", "lo": "ㄷ ສຽງທຳມະດາ (ດາ), ㅌ ສຽງມີລົມແຮງ (ທາ), ㄸ ສຽງແໜ້ນ (ດ້າ).", "th": "ㄷ เสียงปกติ (ดา), ㅌ พ่นลมแรง (ทา), ㄸ เสียงแน่น (ดา)", "en": "ㄷ is plain (da), ㅌ is aspirated (ta), ㄸ is tense (tta).", "ja": "ㄷは普通（ダ）、ㅌは息を強く（タ）、ㄸは力を入れて（ッタ）です。"}, "hintCho_b": {"ko": "ㅂ은 보통(바), ㅍ은 바람을 세게(파), ㅃ은 힘을 꽉(빠)이에요.", "lo": "ㅂ ສຽງທຳມະດາ (ບາ), ㅍ ສຽງມີລົມແຮງ (ພາ), ㅃ ສຽງແໜ້ນ (ບ້າ).", "th": "ㅂ เสียงปกติ (บา), ㅍ พ่นลมแรง (พา), ㅃ เสียงแน่น (บา)", "en": "ㅂ is plain (ba), ㅍ is aspirated (pa), ㅃ is tense (ppa).", "ja": "ㅂは普通（バ）、ㅍは息を強く（パ）、ㅃは力を入れて（ッパ）です。"}, "hintCho_j": {"ko": "ㅈ은 보통(자), ㅊ은 바람을 세게(차), ㅉ은 힘을 꽉(짜)이에요.", "lo": "ㅈ ສຽງທຳມະດາ (ຈາ), ㅊ ສຽງມີລົມແຮງ (ຊາ), ㅉ ສຽງແໜ້ນ (ຈ້າ).", "th": "ㅈ เสียงปกติ (จา), ㅊ พ่นลมแรง (ชา), ㅉ เสียงแน่น (จา)", "en": "ㅈ is plain (ja), ㅊ is aspirated (cha), ㅉ is tense (jja).", "ja": "ㅈは普通（ジャ）、ㅊは息を強く（チャ）、ㅉは力を入れて（ッチャ）です。"}, "hintCho_s": {"ko": "ㅅ은 보통(사), ㅆ은 힘을 꽉 준 소리(싸)예요.", "lo": "ㅅ ສຽງທຳມະດາ (ສາ), ㅆ ສຽງແໜ້ນ (ຊ້າ).", "th": "ㅅ เสียงปกติ (ซา), ㅆ เสียงแน่น (ซา)", "en": "ㅅ is plain (sa); ㅆ is tense (ssa).", "ja": "ㅅは普通（サ）、ㅆは強い音（ッサ）です。"}, "hintCho_n": {"ko": "ㄴ은 혀끝이 윗잇몸(나), ㄹ은 혀를 살짝 굴려요(라).", "lo": "ㄴ ປາຍລີ້ນແຕະເຫງືອກເທິງ (ນາ), ㄹ ມ້ວນລີ້ນເລັກນ້ອຍ (ຣາ).", "th": "ㄴ ปลายลิ้นแตะเหงือกบน (นา), ㄹ ม้วนลิ้นเล็กน้อย (รา)", "en": "ㄴ touches the tongue tip to the upper gum (na); ㄹ lightly rolls the tongue (ra).", "ja": "ㄴは舌先を上の歯茎に（ナ）、ㄹは舌を軽く丸めます（ラ）。"}, "hintBm": {"ko": "받침 \"{j}\"가 빠졌어요. \"{exp}\"처럼 끝소리를 꼭 닫아 주세요.", "lo": "ຕົວສະກົດ \"{j}\" ຫາຍໄປ. ອອກສຽງທ້າຍໃຫ້ປິດຄື \"{exp}\".", "th": "ตัวสะกด \"{j}\" หายไป ปิดเสียงท้ายแบบ \"{exp}\"", "en": "The final \"{j}\" is missing. Close the ending like \"{exp}\".", "ja": "パッチム「{j}」が抜けています。「{exp}」のように終わりを閉じましょう。"}, "hintBe": {"ko": "받침 \"{j}\"는 필요 없어요. 받침 없이 \"{exp}\"라고 해요.", "lo": "ບໍ່ຕ້ອງມີຕົວສະກົດ \"{j}\". ອ່ານ \"{exp}\" ໂດຍບໍ່ມີຕົວສະກົດ.", "th": "ไม่ต้องมีตัวสะกด \"{j}\" อ่าน \"{exp}\" โดยไม่มีตัวสะกด", "en": "You do not need the final \"{j}\". Say \"{exp}\" without it.", "ja": "パッチム「{j}」は要りません。「{exp}」と読みます。"}, "hintBcGen": {"ko": "받침 소리를 다시 들어 보세요. 정답 받침 \"{a}\", 내 받침 \"{b}\"예요.", "lo": "ຟັງສຽງຕົວສະກົດຄືນ. ຄຳຕອບ \"{a}\", ຂອງຂ້ອຍ \"{b}\".", "th": "ฟังเสียงตัวสะกดอีกครั้ง คำตอบ \"{a}\" ของฉัน \"{b}\"", "en": "Listen to the final sound again. Answer \"{a}\", yours \"{b}\".", "ja": "パッチムの音をもう一度聞きましょう。正解「{a}」、入力「{b}」。"}, "hintBc_ㅁ|ㅂ": {"ko": "받침 ㅁ은 입을 다물고(음), ㅂ은 입술을 터뜨려요(읍).", "lo": "ຕົວສະກົດ ㅁ ປິດປາກ (ອຶມ), ㅂ ແຕກສຽງປາກ (ອຶບ).", "th": "ตัวสะกด ㅁ ปิดปาก (อึม), ㅂ เปิดปาก (อึบ)", "en": "Final ㅁ closes the lips (m); final ㅂ pops them (p).", "ja": "パッチムㅁは口を閉じて（ム）、ㅂは唇を弾きます（プ）。"}, "hintBc_ㄴ|ㄹ": {"ko": "받침 ㄴ은 혀끝이 윗잇몸(안), ㄹ은 혀를 굴려요(알).", "lo": "ຕົວສະກົດ ㄴ ປາຍລີ້ນແຕະເຫງືອກ (ອັນ), ㄹ ມ້ວນລີ້ນ (ອັລ).", "th": "ตัวสะกด ㄴ ปลายลิ้นแตะเหงือก (อัน), ㄹ ม้วนลิ้น (อัล)", "en": "Final ㄴ touches the upper gum (n); final ㄹ rolls the tongue (l).", "ja": "パッチムㄴは舌先を歯茎に（ン）、ㄹは舌を丸めます（ル）。"}, "hintBc_ㄱ|ㅋ": {"ko": "받침 ㄱ은 짧게 닫고(국), ㅋ은 바람을 세게 내보내요.", "lo": "ຕົວສະກົດ ㄱ ປິດສັ້ນໆ, ㅋ ມີລົມແຮງອອກມາ.", "th": "ตัวสะกด ㄱ ปิดสั้น ๆ, ㅋ พ่นลมแรง", "en": "Final ㄱ stops short (k); final ㅋ lets out a puff of air.", "ja": "パッチムㄱは短く止め、ㅋは息を強く出します。"}, "hintBc_ㄷ|ㅌ": {"ko": "받침 ㄷ은 짧게 닫고(받), ㅌ은 바람을 세게 내보내요.", "lo": "ຕົວສະກົດ ㄷ ປິດສັ້ນໆ, ㅌ ມີລົມແຮງອອກມາ.", "th": "ตัวสะกด ㄷ ปิดสั้น ๆ, ㅌ พ่นลมแรง", "en": "Final ㄷ stops short (t); final ㅌ lets out a puff of air.", "ja": "パッチムㄷは短く止め、ㅌは息を強く出します。"}, "hintBc_ㅅ|ㅆ": {"ko": "받침 ㅅ은 짧게 닫고(옷), ㅆ은 더 힘있게 닫아요(있).", "lo": "ຕົວສະກົດ ㅅ ປິດສັ້ນໆ, ㅆ ປິດແໜ້ນກວ່າ.", "th": "ตัวสะกด ㅅ ปิดสั้น ๆ, ㅆ ปิดแน่นกว่า", "en": "Final ㅅ stops short (ot); final ㅆ is held tighter.", "ja": "パッチムㅅは短く止め、ㅆはより強く止めます。"}, "hintLenShort": {"ko": "글자가 {n}개 부족해요. 정답 \"{exp}\"는 {m}글자예요.", "lo": "ຂາດຕົວອັກສອນ {n} ຕົວ. ຄຳຕອບ \"{exp}\" ມີ {m} ຕົວ.", "th": "ขาดตัวอักษร {n} ตัว คำตอบ \"{exp}\" มี {m} ตัว", "en": "You are {n} syllable(s) short. The answer \"{exp}\" has {m}.", "ja": "{n}字足りません。正解「{exp}」は{m}字です。"}, "hintLenLong": {"ko": "글자가 {n}개 많아요. 정답 \"{exp}\"는 {m}글자예요.", "lo": "ເກີນຕົວອັກສອນ {n} ຕົວ. ຄຳຕອບ \"{exp}\" ມີ {m} ຕົວ.", "th": "เกินตัวอักษร {n} ตัว คำตอบ \"{exp}\" มี {m} ตัว", "en": "You have {n} extra syllable(s). The answer \"{exp}\" has {m}.", "ja": "{n}字多いです。正解「{exp}」は{m}字です。"}, "hintDiffGen": {"ko": "다른 단어를 골랐어요. 정답을 다시 듣고 따라 말해 봐요.", "lo": "ເລືອກຄຳອື່ນ. ຟັງຄຳຕອບຄືນແລ້ວເວົ້າຕາມ.", "th": "เลือกคำอื่นไป ฟังคำตอบอีกครั้งแล้วพูดตาม", "en": "That is a different word. Listen to the answer and say it again.", "ja": "別の単語を選びました。正解をもう一度聞いて言ってみましょう。"}, "hintOtherGen": {"ko": "정답과 달라요. 소리 내어 천천히 따라 말해 봐요.", "lo": "ຍັງບໍ່ກົງກັບຄຳຕອບ. ອ່ານຕາມຊ້າໆ.", "th": "ยังไม่ตรงกับคำตอบ ลองอ่านตามช้า ๆ", "en": "Not quite the answer. Listen slowly and say it again.", "ja": "正解と違います。ゆっくり聞いて言ってみましょう。"}};
+  var AI_WEAK_PREFIX = 'aiw_';
+  var AI_SLOTS = { rz: 'rzCoach', quiz: 'quizCoach', gram: 'gramQuizCoach', wrongReview: 'wrongReviewCoach', kd: 'kdCoach' };
+  var aiCoachState = { rz: null, quiz: null, gram: null, wrongReview: null, kd: null };
+  var AI_CHO_FAMILY = {
+    'ㄱ': 'g', 'ㅋ': 'g', 'ㄲ': 'g', 'ㄷ': 'd', 'ㅌ': 'd', 'ㄸ': 'd',
+    'ㅂ': 'b', 'ㅍ': 'b', 'ㅃ': 'b', 'ㅈ': 'j', 'ㅊ': 'j', 'ㅉ': 'j',
+    'ㅅ': 's', 'ㅆ': 's', 'ㄴ': 'n', 'ㄹ': 'n'
+  };
+
+  function aiStr(key, vars, lg) {
+    var e = AI_STR[key];
+    if (!e) return '';
+    var k = lg || lang;
+    var s = (e[k] !== undefined && e[k] !== null) ? e[k] : (e.ko || '');
+    if (vars) {
+      for (var v in vars) {
+        if (Object.prototype.hasOwnProperty.call(vars, v)) s = s.split('{' + v + '}').join(String(vars[v]));
+      }
+    }
+    return s;
+  }
+  function aiHasHangul(s) { return /[\uAC00-\uD7A3\u3131-\u318E]/.test(String(s || '')); }
+  function aiCanonPair(a, b) { return (String(a) <= String(b)) ? (String(a) + '|' + String(b)) : (String(b) + '|' + String(a)); }
+  function aiChoFamily(j) { return AI_CHO_FAMILY[j] || ''; }
+  function aiCharInfo(ch) {
+    if (!ch) return null;
+    var c = ch.charCodeAt(0);
+    if (c >= 0xAC00 && c <= 0xD7A3) {
+      var d = khDecomposeChar(ch);
+      return { cho: d.cho, jung: d.jung, jong: d.jong };
+    }
+    if (KJ_CHO.indexOf(ch) >= 0) return { cho: ch, jung: '-', jong: '-' };
+    if (KJ_JUNG.indexOf(ch) >= 0) return { cho: '-', jung: ch, jong: '-' };
+    return null;
+  }
+  function aiWordDistance(a, b) {
+    var m = String(a || '').length, n = String(b || '').length;
+    var dp = [];
+    for (var q = 0; q <= n; q++) dp[q] = q;
+    for (var i = 1; i <= m; i++) {
+      var prev = dp[0];
+      dp[0] = i;
+      for (var j = 1; j <= n; j++) {
+        var tmp = dp[j];
+        var cost = (String(a).charAt(i - 1) === String(b).charAt(j - 1)) ? 0 : 1;
+        var v1 = dp[j] + 1;
+        var v2 = dp[j - 1] + 1;
+        var v3 = prev + cost;
+        dp[j] = Math.min(v1, v2, v3);
+        prev = tmp;
+      }
+    }
+    return dp[n];
+  }
+
+  /* ── 실시간 자모·받침 정밀 비교 엔진 ──────────────────────────────
+     expected(정답) vs actual(내 입력/내 선택) 를 글자별로 초성/중성/종성 분해.
+     반환: { ok, type, types, issues[], patterns[], hintKey, hintVars, ... } */
+  function diagnoseKoreanAnswer(expected, actual) {
+    var expRaw = (expected === undefined || expected === null) ? '' : String(expected);
+    var actRaw = (actual === undefined || actual === null) ? '' : String(actual);
+    var E = expRaw.replace(/\s+/g, '');
+    var A = actRaw.replace(/\s+/g, '');
+    var out = {
+      ok: false, expected: expRaw, actual: actRaw, expectedNorm: E, actualNorm: A,
+      type: 'ok', types: [], issues: [], patterns: [], primary: null, detailed: true,
+      hintKey: '', hintVars: {}
+    };
+    if (!E && !A) { out.ok = true; return out; }
+    if (E === A) { out.ok = true; return out; }
+
+    var maxLen = Math.max(E.length, A.length);
+    var eInfo = [], aInfo = [], jE = [], jA = [];
+    var i;
+    for (i = 0; i < E.length; i++) {
+      var ei0 = aiCharInfo(E.charAt(i));
+      eInfo.push(ei0);
+      if (ei0) {
+        if (ei0.cho !== '-') jE.push('c' + ei0.cho);
+        if (ei0.jung !== '-') jE.push('v' + ei0.jung);
+        if (ei0.jong !== '-') jE.push('t' + ei0.jong);
+      } else { jE.push('x' + E.charAt(i)); }
+    }
+    for (i = 0; i < A.length; i++) {
+      var ai0 = aiCharInfo(A.charAt(i));
+      aInfo.push(ai0);
+      if (ai0) {
+        if (ai0.cho !== '-') jA.push('c' + ai0.cho);
+        if (ai0.jung !== '-') jA.push('v' + ai0.jung);
+        if (ai0.jong !== '-') jA.push('t' + ai0.jong);
+      } else { jA.push('x' + A.charAt(i)); }
+    }
+    var same = 0;
+    for (i = 0; i < Math.min(E.length, A.length); i++) { if (E.charAt(i) === A.charAt(i)) same++; }
+    var cnt = {};
+    for (i = 0; i < jE.length; i++) cnt[jE[i]] = (cnt[jE[i]] || 0) + 1;
+    var overlap = 0;
+    for (i = 0; i < jA.length; i++) {
+      if (cnt[jA[i]] > 0) { cnt[jA[i]]--; overlap++; }
+    }
+    var maxJ = Math.max(jE.length, jA.length) || 1;
+    var sylRatio = same / (maxLen || 1);
+    var jamoRatio = overlap / maxJ;
+    var prefixRel = (E.indexOf(A) === 0) || (A.indexOf(E) === 0);
+    var detailed = prefixRel || (maxLen <= 2) || (sylRatio >= 0.5) || (jamoRatio >= 0.65) || (maxLen <= 3 && jamoRatio >= 0.5);
+    if (!detailed) {
+      out.detailed = false;
+      out.type = 'different';
+      out.types = ['different'];
+      out.hintKey = 'hintDiffGen';
+      out.hintVars = { exp: expRaw, act: actRaw };
+      return out;
+    }
+
+    var issues = [];
+    for (i = 0; i < maxLen; i++) {
+      if (i >= A.length) {
+        issues.push({ idx: i, kind: 'missing', part: 'char', exp: E.charAt(i), act: '', expChar: E.charAt(i), actChar: '' });
+        continue;
+      }
+      if (i >= E.length) {
+        issues.push({ idx: i, kind: 'extra', part: 'char', exp: '', act: A.charAt(i), expChar: '', actChar: A.charAt(i) });
+        continue;
+      }
+      var ec = E.charAt(i), ac = A.charAt(i);
+      if (ec === ac) continue;
+      var e0 = eInfo[i], a0 = aInfo[i];
+      if (!e0 || !a0) {
+        issues.push({ idx: i, kind: 'diff', part: 'char', exp: ec, act: ac, expChar: ec, actChar: ac });
+        continue;
+      }
+      if (e0.cho !== a0.cho) issues.push({ idx: i, kind: 'cho', part: 'cho', exp: e0.cho === '-' ? '' : e0.cho, act: a0.cho === '-' ? '' : a0.cho, expChar: ec, actChar: ac });
+      if (e0.jung !== a0.jung) issues.push({ idx: i, kind: 'vowel', part: 'jung', exp: e0.jung === '-' ? '' : e0.jung, act: a0.jung === '-' ? '' : a0.jung, expChar: ec, actChar: ac });
+      if (e0.jong !== a0.jong) {
+        if (e0.jong !== '-' && a0.jong === '-') issues.push({ idx: i, kind: 'batchim_missing', part: 'jong', exp: e0.jong, act: '', expChar: ec, actChar: ac });
+        else if (e0.jong === '-' && a0.jong !== '-') issues.push({ idx: i, kind: 'batchim_extra', part: 'jong', exp: '', act: a0.jong, expChar: ec, actChar: ac });
+        else issues.push({ idx: i, kind: 'batchim_confused', part: 'jong', exp: e0.jong, act: a0.jong, expChar: ec, actChar: ac });
+      }
+    }
+    for (i = 0; i < issues.length; i++) {
+      var it = issues[i];
+      it.group = '';
+      it.pattern = '';
+      if (it.kind === 'cho') { it.group = 'cho'; it.pattern = 'c:' + aiCanonPair(it.exp, it.act); }
+      else if (it.kind === 'vowel') { it.group = 'vowel'; it.pattern = 'v:' + aiCanonPair(it.exp, it.act); }
+      else if (it.kind === 'batchim_missing') { it.group = 'batchim'; it.pattern = 'bm:' + it.exp; }
+      else if (it.kind === 'batchim_extra') { it.group = 'batchim'; it.pattern = 'be:' + it.act; }
+      else if (it.kind === 'batchim_confused') { it.group = 'batchim'; it.pattern = 'bc:' + aiCanonPair(it.exp, it.act); }
+      else if (it.kind === 'missing') { it.group = 'length'; it.pattern = 'len:s'; }
+      else if (it.kind === 'extra') { it.group = 'length'; it.pattern = 'len:l'; }
+      else { it.group = 'other'; }
+    }
+    out.issues = issues;
+    var types = [];
+    for (i = 0; i < issues.length; i++) { if (types.indexOf(issues[i].group) < 0) types.push(issues[i].group); }
+    out.types = types;
+    for (i = 0; i < issues.length; i++) { if (issues[i].pattern && out.patterns.indexOf(issues[i].pattern) < 0) out.patterns.push(issues[i].pattern); }
+
+    var first = issues.length ? issues[0] : null;
+    for (i = 0; i < issues.length; i++) {
+      if (issues[i].group !== 'length' && issues[i].group !== 'other') { first = issues[i]; break; }
+    }
+    out.primary = first;
+    if (!first) { out.type = 'other'; out.hintKey = 'hintOtherGen'; out.hintVars = { exp: expRaw, act: actRaw }; return out; }
+    if (first.group === 'length') {
+      var delta = A.length - E.length;
+      out.type = 'length';
+      out.hintKey = delta < 0 ? 'hintLenShort' : 'hintLenLong';
+      out.hintVars = { n: Math.abs(delta), exp: expRaw, m: E.length };
+    } else if (first.group === 'cho') {
+      out.type = 'cho';
+      var fam = aiChoFamily(first.exp);
+      var hk = (fam && fam === aiChoFamily(first.act)) ? ('hintCho_' + fam) : '';
+      out.hintKey = (hk && AI_STR[hk]) ? hk : 'hintChoGen';
+      out.hintVars = { a: first.exp, b: first.act, exp: expRaw, act: actRaw };
+    } else if (first.group === 'vowel') {
+      out.type = 'vowel';
+      var vk = 'hintV_' + aiCanonPair(first.exp, first.act);
+      out.hintKey = AI_STR[vk] ? vk : 'hintVowelGen';
+      out.hintVars = { a: first.exp, b: first.act, exp: expRaw, act: actRaw };
+    } else if (first.group === 'batchim') {
+      out.type = 'batchim';
+      if (first.kind === 'batchim_missing') { out.hintKey = 'hintBm'; out.hintVars = { j: first.exp, exp: expRaw, act: actRaw }; }
+      else if (first.kind === 'batchim_extra') { out.hintKey = 'hintBe'; out.hintVars = { j: first.act, exp: expRaw, act: actRaw }; }
+      else {
+        var bk = 'hintBc_' + aiCanonPair(first.exp, first.act);
+        out.hintKey = AI_STR[bk] ? bk : 'hintBcGen';
+        out.hintVars = { a: first.exp, b: first.act, exp: expRaw, act: actRaw };
+      }
+    } else {
+      out.type = 'other';
+      out.hintKey = 'hintOtherGen';
+      out.hintVars = { exp: expRaw, act: actRaw };
+    }
+    return out;
+  }
+  function aiHintFor(d, lg) {
+    if (!d || !d.hintKey) return '';
+    return aiStr(d.hintKey, d.hintVars, lg);
+  }
+
+  /* ── 약점 패턴 카운트 (localStorage, 개인정보 0) ── */
+  function aiCoachRecordWeak(d) {
+    if (!d || d.ok || !d.patterns || !d.patterns.length) return;
+    for (var i = 0; i < d.patterns.length; i++) {
+      var p = d.patterns[i];
+      if (!p) continue;
+      var k = AI_WEAK_PREFIX + p;
+      var n = Number(storeGet(k) || '0') || 0;
+      store.set(k, String(n + 1));
+    }
+  }
+  function aiCoachClearWeak() {
+    var keys = store.keys(AI_WEAK_PREFIX);
+    for (var i = 0; i < keys.length; i++) store.del(keys[i]);
+  }
+  function aiReadWeakList() {
+    var keys = store.keys(AI_WEAK_PREFIX);
+    var list = [];
+    for (var i = 0; i < keys.length; i++) {
+      var pk = keys[i].slice(AI_WEAK_PREFIX.length);
+      var n = Number(storeGet(keys[i]) || '0') || 0;
+      if (n > 0) list.push({ pattern: pk, count: n });
+    }
+    list.sort(function (a, b) { return (b.count - a.count) || (a.pattern < b.pattern ? -1 : (a.pattern > b.pattern ? 1 : 0)); });
+    return list;
+  }
+  function aiPatternLabel(p) {
+    if (!p) return '';
+    var c = p.indexOf(':');
+    var kind = c > 0 ? p.slice(0, c) : p;
+    var rest = c > 0 ? p.slice(c + 1) : '';
+    if (kind === 'v' || kind === 'c') {
+      var ab = rest.split('|');
+      return (ab[0] || '') + ' ↔ ' + (ab[1] || '');
+    }
+    if (kind === 'bm') return aiStr('patBm', { j: rest });
+    if (kind === 'be') return aiStr('patBe', { j: rest });
+    if (kind === 'bc') {
+      var ab2 = rest.split('|');
+      return aiStr('patBc', { a: ab2[0] || '', b: ab2[1] || '' });
+    }
+    if (kind === 'len') return rest === 's' ? aiStr('patLenShort') : aiStr('patLenLong');
+    return p;
+  }
+
+  /* ── 인라인 카드 렌더 ── */
+  function aiCoachDiag(exp, act, mode) {
+    var e = (exp === undefined || exp === null) ? '' : String(exp);
+    var a = (act === undefined || act === null) ? '' : String(act);
+    if (!e || !a) return null;
+    if (!aiHasHangul(e) || !aiHasHangul(a)) return null;
+    var d = diagnoseKoreanAnswer(e, a);
+    if (d.ok) return null;
+    d.mode = (mode === 'typed') ? 'typed' : 'choice';
+    return d;
+  }
+  function aiCoachRecordOnly(slot, exp, act, mode) {
+    var d = aiCoachDiag(exp, act, mode);
+    aiCoachState[slot] = d;
+    if (d) aiCoachRecordWeak(d);
+    return d;
+  }
+  function aiReplay(text) {
+    var s = String(text || '').replace(/\s+/g, ' ').replace(/^\s+|\s+$/g, '');
+    if (!s) return;
+    var r = (ttsRate <= 0.5) ? 0.5 : 0.75;
+    speakKo(s, false, r);
+  }
+  function aiCoachPaint(slot) {
+    var box = $(AI_SLOTS[slot] || '');
+    if (!box) return;
+    var base = 'ai-coach' + (slot === 'kd' ? ' kd-coach' : '');
+    var d = aiCoachState[slot];
+    box.innerHTML = '';
+    if (!d) {
+      box.hidden = true;
+      box.className = base;
+      return;
+    }
+    box.hidden = false;
+    box.className = base + ' ai-coach-' + (d.type || 'other');
+    var head = div('ai-coach-head');
+    head.appendChild(span('ai-coach-title', aiStr('aiTitle')));
+    var rep = el('button', 'ai-coach-replay');
+    rep.type = 'button';
+    rep.setAttribute('data-ai-slot', slot);
+    rep.textContent = aiStr('aiReplay');
+    (function (txt) { rep.addEventListener('click', function (ev) { if (ev && ev.preventDefault) ev.preventDefault(); aiReplay(txt); }); })(d.expected);
+    head.appendChild(rep);
+    box.appendChild(head);
+
+    var ans = div('ai-coach-ans');
+    ans.appendChild(span('ai-coach-lbl', aiStr('aiAnswer')));
+    ans.appendChild(span('ai-coach-exp', d.expected));
+    ans.appendChild(span('ai-coach-lbl ai-coach-lbl-mine', aiStr(d.mode === 'typed' ? 'aiMine' : 'aiPicked')));
+    ans.appendChild(span('ai-coach-act', d.actual || '—'));
+    box.appendChild(ans);
+
+    var mineKey = d.mode === 'typed' ? 'aiChipAct' : 'aiChipPick';
+    var noneTxt = aiStr('aiNone');
+    var shown = 0;
+    for (var i = 0; i < d.issues.length && shown < 3; i++) {
+      var it = d.issues[i];
+      var row = div('ai-coach-row');
+      var partTxt = it.part === 'cho' ? aiStr('aiPartCho') : (it.part === 'jung' ? aiStr('aiPartJung') : (it.part === 'jong' ? aiStr('aiPartJong') : ''));
+      row.appendChild(div('ai-coach-pos', aiStr('aiPosNth', { n: it.idx + 1 }) + (partTxt ? ' · ' + partTxt : '')));
+      var chips = div('ai-coach-chips');
+      chips.appendChild(span('ai-coach-chip exp', aiStr('aiChipExp', { v: it.exp || noneTxt })));
+      chips.appendChild(span('ai-coach-vs', '↔'));
+      chips.appendChild(span('ai-coach-chip act', aiStr(mineKey, { v: it.act || noneTxt })));
+      row.appendChild(chips);
+      box.appendChild(row);
+      shown++;
+    }
+    var hintTxt = aiHintFor(d);
+    if (hintTxt) box.appendChild(div('ai-coach-hint', '💡 ' + hintTxt));
+  }
+  function aiCoachClear(slot) { aiCoachState[slot] = null; aiCoachPaint(slot); }
+
+  /* ── 한글 요리 연구소: 매칭 실패 단어 → 가장 가까운 정답 후보로 진단 ── */
+  function aiCoachKitchenWrong(text) {
+    var t0 = String(text || '').replace(/\s+/g, '');
+    if (!t0 || !aiHasHangul(t0)) { aiCoachClear('kd'); return null; }
+    var best = '', bestScore = 999;
+    function consider(ko) {
+      var w = String(ko || '').replace(/\s+/g, '');
+      if (!w || w === t0) return;
+      var sc = aiWordDistance(w, t0);
+      if (sc < bestScore || (sc === bestScore && w.length < best.length)) { best = w; bestScore = sc; }
+    }
+    var k;
+    for (k in KJ_ING_BY_KO) { if (Object.prototype.hasOwnProperty.call(KJ_ING_BY_KO, k)) consider(k); }
+    for (k in KJ_RECIPE_BY_KO) { if (Object.prototype.hasOwnProperty.call(KJ_RECIPE_BY_KO, k)) consider(k); }
+    for (k in KJ_ALT_DISH_BY_KO) { if (Object.prototype.hasOwnProperty.call(KJ_ALT_DISH_BY_KO, k)) consider(k); }
+    if (!best || bestScore > 2) { aiCoachClear('kd'); return null; }
+    var d = aiCoachRecordOnly('kd', best, t0, 'typed');
+    aiCoachPaint('kd');
+    aiCoachScrollKitchen();
+    return d;
+  }
+  /* 하단 고정 자판에 가리지 않도록 코치 카드가 보이는 위치로 스크롤 */
+  function aiCoachScrollKitchen() {
+    try {
+      var ov = $('kitchenOverlay'), c = $('kdCoach'), kb = $('kdKb');
+      if (!ov || !c || !kb || typeof c.getBoundingClientRect !== 'function') return;
+      var cr = c.getBoundingClientRect(), kr = kb.getBoundingClientRect();
+      var delta = cr.bottom - (kr.top - 12);
+      if (delta > 0) ov.scrollTop = (ov.scrollTop || 0) + delta + 8;
+    } catch (e) {}
+  }
+
+  /* ── 약점 요약 (오답·통계) + 홈 칩 ── */
+  function aiCoachRenderWeak() {
+    var title = $('weakCoachTitle');
+    if (title) title.textContent = aiStr('weakTitle');
+    var list = $('weakCoachList');
+    if (!list) return;
+    list.innerHTML = '';
+    var top = aiReadWeakList().slice(0, 3);
+    if (!top.length) {
+      list.appendChild(div('ai-weak-empty', aiStr('weakEmpty')));
+      return;
+    }
+    for (var i = 0; i < top.length; i++) {
+      var row = div('ai-weak-row');
+      row.setAttribute('data-pat', top[i].pattern);
+      row.appendChild(span('ai-weak-rank', String(i + 1)));
+      row.appendChild(span('ai-weak-pat', aiPatternLabel(top[i].pattern)));
+      row.appendChild(span('ai-weak-count', aiStr('weakTimesFmt', { n: top[i].count })));
+      list.appendChild(row);
+    }
+  }
+  function aiCoachUpdateHome() {
+    var pill = $('aiWeakPill');
+    if (!pill) return;
+    var top = aiReadWeakList().slice(0, 3);
+    if (!top.length) { pill.hidden = true; pill.textContent = ''; return; }
+    pill.hidden = false;
+    pill.textContent = aiStr('weakPillFmt', { p: aiPatternLabel(top[0].pattern), n: top[0].count });
+  }
+  function aiCoachRefreshLanguage() {
+    aiCoachPaint('rz');
+    aiCoachPaint('quiz');
+    aiCoachPaint('gram');
+    aiCoachPaint('wrongReview');
+    aiCoachPaint('kd');
+    aiCoachRenderWeak();
+    aiCoachUpdateHome();
+  }
+  function initAiCoach() {
+    var pill = $('aiWeakPill');
+    if (pill && typeof pill.addEventListener === 'function') {
+      pill.addEventListener('click', function () { switchTab('wrong'); });
+    }
+    aiCoachRenderWeak();
+    aiCoachUpdateHome();
+  }
+
+  /* 테스트/디버그용 공개 훅 (읽기 전용 오프라인 계산) */
+  if (typeof window !== 'undefined') {
+    window.diagnoseKoreanAnswer = diagnoseKoreanAnswer;
+    window.AICOACH = {
+      diagnose: diagnoseKoreanAnswer,
+      hint: aiHintFor,
+      weakList: aiReadWeakList,
+      patternLabel: aiPatternLabel,
+      clearWeak: aiCoachClearWeak,
+      record: function (e, a) { var d = diagnoseKoreanAnswer(e, a); aiCoachRecordWeak(d); return d; },
+      state: aiCoachState
+    };
   }
 
   /* ══ v8.2b: 🌐 Language 드롭다운 + 첫 방문 환영(Language first!) ══ */
@@ -9856,6 +10410,7 @@ html[data-theme="dark"] .welcome-logo { background: linear-gradient(135deg, #1E3
     kRefreshLanguage();
     refreshTraceLanguage();
     gramRefreshLanguage();
+    aiCoachRefreshLanguage();
     updateContinueOnly();
   }
   function updateContinueOnly() {
@@ -10121,6 +10676,7 @@ html[data-theme="dark"] .welcome-logo { background: linear-gradient(135deg, #1E3
     initLanguageMenu();
     initWelcomeButtons();
     initGrammar();
+    initAiCoach();
     initBackButton();
     initWelcome();
   }
